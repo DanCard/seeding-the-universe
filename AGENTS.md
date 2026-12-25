@@ -15,7 +15,8 @@
 
 ## Production & Media Rules (Owner's Canon)
 - **Realistic physics:** Every big number is backed by a script; flag physical trade-offs and errors openly.
-- **Narration voices:** Alternate narration **scene-by-scene** between a man's voice and a woman's voice, and/or between different higher-pitched women's voices (`edge-tts` `en-US-EmmaMultilingualNeural +8Hz`, `en-US-AvaMultilingualNeural +4Hz`, `en-US-AriaNeural +6Hz`, `en-US-JennyNeural +5Hz`, alternating with `en-US-AndrewMultilingualNeural` or `en-US-BrianMultilingualNeural`).
+- **Narration voices (character-specific permanent cast, 2026-12-25):** Every recurring character owns a permanent voice in `pipeline/audio.py` (Kokoro-82M local + `edge-tts`): `NOVA` (`kokoro: jf_alpha`, `en-us`), `SOLA`/`LYRA` (`zh-CN-XiaoxiaoNeural`), `VELA`/`RHEA` (`kokoro: af_sky`, `en-us`), `ARTHUR` (`kokoro: bm_george`, `en-gb`), `VIKTOR` (`pl-PL-MarekNeural`), and `RYAN` (`en-GB-RyanNeural`).
+- **Never delete superseded assets:** Always move superseded renders, clips, keyframes, and audio auditions into `archive/` rather than deleting them.
 - **Video watermark (owner's rule, 2026-12-12):**
   - Every visual shot carries a small, slowly moving `"© Daniel Cardenas"` watermark at **20% opacity (80% transparent)** with a **different start position and drift direction on each shot**.
   - Text-only cards carry **exactly ONE** slowly moving 20%-opaque `"© 2026 Daniel Cardenas · All rights reserved"` notice.

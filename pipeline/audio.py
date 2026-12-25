@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Shared edge-tts narration & ambient synth score generator for SEEDING THE UNIVERSE.
+"""Shared narration (Kokoro-82M local + edge-tts) & ambient synth score generator.
 
-Honors canon voice-casting preference (2026-12-13):
-  Alternate scene-by-scene between higher-pitched women's voices and/or male voices.
+Honors canon character-specific voice casting (2026-12-25):
+  Each recurring character owns a permanent, distinct voice across explainers and stories.
 
 Usage:
   python3 -m pipeline.audio videos/01-solar-system/<slug>
@@ -14,25 +14,64 @@ import argparse
 import asyncio
 import importlib.util
 import math
+import os
 import subprocess
+import sys
 import tempfile
 import wave
 from pathlib import Path
 
+# Auto-switch into repo .venv when invoked via system python3 so kokoro_onnx + edge_tts both work
+_REPO_ROOT = Path(__file__).resolve().parent.parent
+if str(_REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(_REPO_ROOT))
+_VENV_PY = _REPO_ROOT / ".venv" / "bin" / "python"
+if _VENV_PY.exists() and Path(sys.executable).resolve() != _VENV_PY.resolve():
+    try:
+        import kokoro_onnx  # noqa: F401
+    except ImportError:
+        os.execv(str(_VENV_PY), [str(_VENV_PY), "-m", "pipeline.audio", *sys.argv[1:]])
+
 import edge_tts
 import numpy as np
 
-# Canon voice roster (higher-pitched female leads + ultra-high NOVA/ANA + alternating male voices)
-VOICES: dict[str, tuple[str, str, str]] = {
-    "EMMA":   ("en-US-EmmaMultilingualNeural",   "+0%", "+8Hz"),
-    "NOVA":   ("en-US-AriaNeural",               "+2%", "+22Hz"),  # ultra-high-pitched luminous female
-    "ANA":    ("en-US-AnaNeural",                "+0%", "+6Hz"),   # naturally ultra-high youthful female
-    "AVA":    ("en-US-AvaMultilingualNeural",    "+0%", "+4Hz"),
-    "ARIA":   ("en-US-AriaNeural",               "+0%", "+6Hz"),
-    "JENNY":  ("en-US-JennyNeural",              "+0%", "+5Hz"),
-    "ANDREW": ("en-US-AndrewMultilingualNeural", "+0%", "+0Hz"),
-    "BRIAN":  ("en-US-BrianMultilingualNeural",  "+0%", "+0Hz"),
+# Permanent character voice roster (3 Female + 3 Male):
+#   ("kokoro", voice_name, lang, speed)
+#   ("edge",   voice_name, rate, pitch)
+VOICES: dict[str, tuple[str, str, str, str]] = {
+    # Female Leads
+    "NOVA":   ("kokoro", "jf_alpha",             "en-us", "1.02"),  # Immortal female android (bright Japanese timbre, fluent English)
+    "SOLA":   ("edge",   "zh-CN-XiaoxiaoNeural", "+0%",   "+0Hz"),  # Albedo Lineage — Yellow Hair (Sola / Lyra)
+    "LYRA":   ("edge",   "zh-CN-XiaoxiaoNeural", "+0%",   "+0Hz"),  # Albedo Lineage — Yellow Hair (Arc I/II)
+    "VELA":   ("kokoro", "af_sky",               "en-us", "1.02"),  # Albedo Lineage — Red Hair (Vela / Rhea)
+    "RHEA":   ("kokoro", "af_sky",               "en-us", "1.02"),  # Albedo Lineage — Red Hair (Arc III)
+    # Male Specialists / Directors
+    "ARTHUR": ("kokoro", "bm_george",            "en-gb", "1.00"),  # Senior British Orbital Physicist (classic BBC tone)
+    "VIKTOR": ("edge",   "pl-PL-MarekNeural",    "+0%",   "+0Hz"),  # Slavic Chief Mass-Driver & Industrial Engineer
+    "RYAN":   ("edge",   "en-GB-RyanNeural",     "+0%",   "+0Hz"),  # Modern British Mission Flight Director
+    # Legacy aliases (mapped onto locked cast so older scripts stay compatible)
+    "EMMA":   ("edge",   "zh-CN-XiaoxiaoNeural", "+0%",   "+0Hz"),
+    "ANDREW": ("kokoro", "bm_george",            "en-gb", "1.00"),
+    "BRIAN":  ("edge",   "en-GB-RyanNeural",     "+0%",   "+0Hz"),
+    "ANA":    ("edge",   "en-US-AnaNeural",      "+0%",   "+0Hz"),
 }
+
+_KOKORO_INSTANCE = None
+
+
+def _get_kokoro():
+    global _KOKORO_INSTANCE
+    if _KOKORO_INSTANCE is None:
+        from kokoro_onnx import Kokoro
+        model_path = Path(os.path.expanduser("~/.cache/kokoro-onnx/kokoro-v1.0.onnx"))
+        voices_path = Path(os.path.expanduser("~/.cache/kokoro-onnx/voices-v1.0.bin"))
+        if not model_path.exists() or not voices_path.exists():
+            raise FileNotFoundError(
+                f"Missing Kokoro model files in {model_path.parent}. "
+                "Download kokoro-v1.0.onnx and voices-v1.0.bin first."
+            )
+        _KOKORO_INSTANCE = Kokoro(str(model_path), str(voices_path))
+    return _KOKORO_INSTANCE
 
 SCORE_PRESETS: dict[str, tuple[float, list[tuple[float, ...]]]] = {
     "jovian_dm": (
@@ -79,7 +118,26 @@ def probe_duration(path: Path) -> float:
 
 
 async def _synth_part(text: str, speaker: str, out_path: Path) -> None:
-    voice, rate, pitch = VOICES[speaker.upper()]
+    backend, voice, arg1, arg2 = VOICES[speaker.upper()]
+    if backend == "kokoro":
+        import soundfile as sf
+        kokoro = _get_kokoro()
+        samples, sr = kokoro.create(text, voice=voice, speed=float(arg2), lang=arg1)
+        wav_tmp = out_path.with_suffix(".wav")
+        sf.write(str(wav_tmp), samples, sr)
+        subprocess.run(
+            [
+                "ffmpeg", "-y", "-i", str(wav_tmp),
+                "-ar", "48000", "-ac", "2",
+                "-c:a", "libmp3lame", "-b:a", "192k",
+                str(out_path),
+            ],
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True,
+        )
+        wav_tmp.unlink(missing_ok=True)
+        return
+
+    rate, pitch = arg1, arg2
     last_err: Exception | None = None
     for attempt in range(1, 5):
         try:
@@ -97,7 +155,13 @@ async def _synth_part(text: str, speaker: str, out_path: Path) -> None:
 def _concat_parts(parts: list[tuple[Path, float]], out_mp3: Path) -> None:
     if len(parts) == 1 and parts[0][1] <= 0.0:
         subprocess.run(
-            ["ffmpeg", "-y", "-i", str(parts[0][0]), "-c:a", "libmp3lame", "-b:a", "192k", str(out_mp3)],
+            [
+                "ffmpeg", "-y", "-i", str(parts[0][0]),
+                "-ar", "48000", "-ac", "2",
+                "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
+                "-c:a", "libmp3lame", "-b:a", "192k",
+                str(out_mp3),
+            ],
             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True,
         )
         return
@@ -114,7 +178,7 @@ def _concat_parts(parts: list[tuple[Path, float]], out_mp3: Path) -> None:
             nodes.append(f"[{idx}:a]aformat=channel_layouts=stereo[a{idx}]")
             idx += 1
     inputs = "".join(f"[a{i}]" for i in range(idx))
-    nodes.append(f"{inputs}concat=n={idx}:v=0:a=1[out]")
+    nodes.append(f"{inputs}concat=n={idx}:v=0:a=1,loudnorm=I=-16:TP=-1.5:LRA=11[out]")
     cmd.extend([
         "-filter_complex", ";".join(nodes),
         "-map", "[out]",

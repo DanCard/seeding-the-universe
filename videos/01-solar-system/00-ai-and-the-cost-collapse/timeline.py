@@ -11,31 +11,33 @@ SLUG = "00-ai-and-the-cost-collapse"
 SCORE_PRESET = "forge_cm"
 SCORE_DURATION = 160.0
 
-# 3-Voice alternating rotation: EMMA (high female) -> ANDREW (male) -> NOVA (ultra-high female)
+# Permanent Character Cast:
+#   ARTHUR (British Orbital Physicist) · VIKTOR (Slavic Chief Industrial Engineer)
+#   NOVA (Female Android) · SOLA (Sahara Heroine) · VELA (Mars/Venus Orbital Heroine)
 DIALOGUE = [
     ("vo_01_cost.mp3", [
-        ("EMMA", "Every time someone proposes terraforming Mars or Venus, the first objection is money. Moving planets sounds like quadrillions of dollars no nation could ever afford.", 0.0),
+        ("ARTHUR", "Every time someone proposes terraforming Mars or Venus, the first objection is money. Moving planets sounds like quadrillions of dollars no nation could ever afford.", 0.0),
     ]),
     ("vo_02_ai.mp3", [
-        ("ANDREW", "That objection assumes human labor and Earth-built hardware. What changes everything is super-capable AI on Earth — running dark, fully automated factories that never sleep, never strike, and never charge wages.", 0.0),
+        ("VIKTOR", "That objection assumes human labor and Earth built hardware. What changes everything is super capable AI on Earth — running dark, fully automated factories that never sleep, never strike, and never charge wages.", 0.0),
     ]),
     ("vo_03_replicate.mp3", [
         ("NOVA", "Once autonomous robots can mine raw ore, refine steel, and assemble exact copies of themselves, the cost of megastructures collapses toward zero. Energy and raw rock are free in space.", 0.0),
     ]),
     ("vo_04_sahara.mp3", [
-        ("EMMA", "Humanity doesn't start in deep space. Robotic swarms prove the economics right here on Earth — carving canals into barren Saharan basins and sintering desert sand into gleaming ocean seawalls.", 0.0),
+        ("SOLA", "Humanity doesn't start in deep space. Robotic swarms prove the economics right here on Earth — carving canals into barren Saharan basins and sintering desert sand into gleaming ocean seawalls.", 0.0),
     ]),
     ("vo_05_seed.mp3", [
-        ("ANDREW", "And that unlocks the single rule of cheap space engineering: never ship a megastructure from Earth. Ship a single five-hundred-tonne robotic seed factory — and let it eat the destination world.", 0.0),
+        ("VIKTOR", "And that unlocks the single rule of cheap space engineering: never ship a megastructure from Earth. Ship a single five hundred tonne robotic seed factory — and let it eat the destination world.", 0.0),
     ]),
     ("vo_06_mercury.mp3", [
         ("NOVA", "Land one five-hundred-tonne smelter on iron-rich Mercury, where sunlight is ten times brighter than on Earth. Within decades, self-replicating robots coat the horizon in mirrors — unlocking five point five zettawatts of free solar power.", 0.0),
     ]),
     ("vo_07_forge.mp3", [
-        ("EMMA", "From that moment on, Earth pays nothing. Mercury's solar swarm refines its own metal into Venus's permanent sunshade, powers hundred-kilometer mass drivers, and funds the entire reconstruction of the Solar System.", 0.0),
+        ("VELA", "From that moment on, Earth pays nothing. Mercury's solar swarm refines its own metal into Venus's permanent sunshade, powers hundred-kilometer mass drivers, and funds the entire reconstruction of the Solar System.", 0.0),
     ]),
     ("vo_08_next.mp3", [
-        ("ANDREW", "With AI labor free and solar energy limitless, terraforming stops being a budget fantasy — and becomes pure orbital mechanics. Next: freezing Venus's ninety-two-bar sky into snow.", 0.0),
+        ("ARTHUR", "With AI labor free and solar energy limitless, terraforming stops being a budget fantasy — and becomes pure orbital mechanics. Next: freezing Venus's ninety-two-bar sky into snow.", 0.0),
     ]),
     ("vo_09_end.mp3", [
         ("NOVA", "The labor is free. Now let's do the physics.", 0.0),
@@ -93,7 +95,7 @@ TIMELINE = [
         hud_lines=("OLD ASSUMPTION: HUMAN LABOR", "SHIPPING HARDWARE FROM EARTH"),
         hud_color="0x5CE1E6",
         ken_burns="zoom_in",
-        label="2. The Cost Objection (EMMA)",
+        label="2. The Cost Objection (ARTHUR)",
     ),
     Shot(
         "visual", 8.0,
@@ -103,7 +105,7 @@ TIMELINE = [
         hud_lines=("24/7 DARK ROBOTIC FACTORIES", "MARGINAL LABOR COST -> ZERO"),
         hud_color="0xFFB347",
         ken_burns="pan_right",
-        label="3. Dark Automated Gigafactories (ANDREW)",
+        label="3. Dark Automated Gigafactories (VIKTOR)",
     ),
     Shot(
         "visual", 8.0,
@@ -123,7 +125,7 @@ TIMELINE = [
         hud_lines=("AUTONOMOUS SWARMS ON EARTH", "TESTING BEFORE DEEP SPACE"),
         hud_color="0x57E389",
         ken_burns="pan_left",
-        label="5. Proof on Earth's Sahara (EMMA)",
+        label="5. Proof on Earth's Sahara (SOLA)",
     ),
     Shot(
         "visual", 8.0,
@@ -133,7 +135,7 @@ TIMELINE = [
         hud_lines=("PAYLOAD: 500 TONNES OF ROBOTS", "BUILD MEGASTRUCTURES ON SITE"),
         hud_color="0x5CE1E6",
         ken_burns="zoom_in",
-        label="6. Ship Only the Seed Factory (ANDREW)",
+        label="6. Ship Only the Seed Factory (VIKTOR)",
     ),
     Shot(
         "visual", 8.0,
@@ -153,7 +155,7 @@ TIMELINE = [
         hud_lines=("POWER: 5.54 x 10^21 WATTS", "POWERS VENUS SHADE & MARS"),
         hud_color="0xFFB347",
         ken_burns="zoom_out",
-        label="8. Mercury's Solar Forge (EMMA)",
+        label="8. Mercury's Solar Forge (VELA)",
     ),
     Shot(
         "visual", 8.0,
@@ -163,7 +165,7 @@ TIMELINE = [
         hud_lines=("VENUS: 409 M SEAS (~YEAR +1,550)", "MARS: 0.42 G @ 1.20 AU (~+1,850)"),
         hud_color="0x5CE1E6",
         ken_burns="zoom_in",
-        label="9. Next: Venus & Mars (ANDREW)",
+        label="9. Next: Venus & Mars (ARTHUR)",
     ),
     Shot(
         "card", 4.2,

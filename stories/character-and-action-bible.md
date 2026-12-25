@@ -39,7 +39,8 @@
 ## 2. NOVA — Recurring Female Android Partner (Arc 0 → Arc III)
 
 1. **Identity:** Physical ceramic-and-titanium female android avatar of **The Steward**, operating beside every generation of the Albedo Lineage—from **Sola** (`YEAR +45`) to **Vela** (`YEAR +395`) to **Lyra** (`YEAR +1,480`) to **Rhea** (`YEAR +4,500+`).
-2. **Voice:** Ultra-high-pitch luminous female (**`NOVA`** = `AriaNeural +22Hz`).
+2. **Voice:** Permanent signature voice — **Kokoro `jf_alpha`** (`en-us`, bright natural Japanese female timbre speaking fluent English, zero artificial pitch-shift).
+   - *Full Locked Crew Voice Cast (`pipeline/audio.py`):* **`NOVA`** (`kokoro: jf_alpha`) · **`SOLA` / `LYRA`** (`edge-tts: zh-CN-XiaoxiaoNeural`) · **`VELA` / `RHEA`** (`kokoro: af_sky`) · **`ARTHUR`** *(British Chief Orbital Physicist, `kokoro: bm_george`)* · **`VIKTOR`** *(Slavic Chief Mass-Driver & Industrial Engineer, `edge-tts: pl-PL-MarekNeural`)* · **`RYAN`** *(Modern British Flight Director, `edge-tts: en-GB-RyanNeural`)*.
 3. **Emotional Arc:** She remembers Sola when flying wingman for Sola's descendant centuries later—watching the exact same blue Sahara-glass shard pass mother-to-daughter across millennia, becoming the living memory of humanity's journey.
 4. **Hard-Sci-Fi Rationale (When Humanoid Robots Make Sense vs. Don't):**
    - *Keep heavy industry non-humanoid:* Tracked canyon excavators, six-legged spider-welders, gantry cranes, and mass-driver crawlers stay specialized industrial machines.
