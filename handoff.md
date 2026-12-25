@@ -1,6 +1,6 @@
 # Session Handoff: SEEDING THE UNIVERSE
 
-*Last updated: 2026-12-25 ~12:00 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
+*Last updated: 2026-12-25 ~13:02 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
 
 ---
 
@@ -8,9 +8,8 @@
 
 - **GitHub:** `https://github.com/DanCard/seeding-the-universe` (`main`, public)
 - **Commits:**
-  - `7b7ad61` — on `origin/main`
-  - `e50311a` — **local only, not pushed** (Reddit writeup, NOVA canon, Part 0 episode)
-  - **Lots of uncommitted work** (see §6). Commit only when the owner asks.
+  - `882056a` — on `origin/main` (character voice cast, Part 0 animated, Parts 1–4 built)
+  - Small uncommitted working tree (see §6). Commit only when the owner asks.
 - **Read-only predecessor repos:** `../terraform-venus-mars` (`master` @ `68f1306`), `../colonize-other-solar-systems`
 
 ---
@@ -28,7 +27,9 @@
 3. **New rule:** never delete superseded assets; move them into `archive/` (added to `AGENTS.md` + canon)
 4. **Part 0 is fully animated** (8/8 Google Flow clips)
 5. **Parts 1–4 written and built** as Ken Burns animatics (`script.md` + `timeline.py` + 8 keyframes + 9 VO clips + score bed each)
-6. **Part 1 is partly animated:** 4 of 8 Flow clips done
+6. **Part 1 is now fully animated (8/8 Flow clips):** `vs_05`–`vs_08` were already generated in the Flow project; downloaded, filed, and assembled (`…-20261225-130127.mp4`).
+7. **Keyframe review + `cm_08` v3:** checked `me_07`, `vr_04`, `cm_05`, `cm_08`; rewrote & regenerated `cm_08` (seed `1941`).
+8. **Local MiniMax-H3 pilot on `cm_05`:** tested pinned start+end frame recipe (7.7 min, 896×512, 5.2s) and assembled into Part 4 for owner comparison.
 
 ---
 
@@ -65,74 +66,73 @@
 | Part | Folder | Latest render (`out/`) | Length | Visuals |
 | :-: | :--- | :--- | :-: | :--- |
 | 0 | `00-ai-and-the-cost-collapse` | `…-20261225-114138.mp4` | 124.4s | ✅ **8/8 Flow clips** |
-| 1 | `01-venus-shade-and-snow` | `…-20261225-113049.mp4` | ~2:10 | 🟡 **4/8 Flow clips** in `clips/` (`vs_01`–`vs_04`); needs re-assembly |
+| 1 | `01-venus-shade-and-snow` | `…-20261225-130127.mp4` | 137.2s | ✅ **8/8 Flow clips** (`vs_01`–`vs_08`) |
 | 2 | `02-mercury-the-double-engine` | `…-20261225-115029.mp4` | 140.4s | Stills only (`me_07` regenerated) |
 | 3 | `03-vesta-and-the-sandbag-ring` | `…-20261225-115137.mp4` | ~2:20 | Stills only (`vr_04` regenerated) |
-| 4 | `04-cooling-mars-and-shepherd-titan` | `…-20261225-115325.mp4` | 151.0s | Stills only (`cm_05`, `cm_08` regenerated) |
+| 4 | `04-cooling-mars-and-shepherd-titan` | `…-20261225-124553.mp4` | 151.0s | 1/8 local H3 clip (`cm_05_h3.mp4`, pilot); rest stills |
 
 - Older renders are in each `out/archive/`; replaced keyframes are in `frames/archive/`
-- **Still to check visually:** the 4 regenerated keyframes (`me_07`, `vr_04`, `cm_05`, `cm_08`) haven't been viewed yet
-  - `vr_04` should show Vesta breaking apart with Mars intact
-  - `cm_08` should show Mars blue and green (terraformed), not red
+- **Keyframes checked (12:20 PT):** `me_07`, `vr_04`, `cm_05` approved as-is
+  - `cm_08` v2 showed literal Earth continents on "Venus" — prompt rewritten (seed `1941`), regenerated; v3 shows cloudy Venus + copper Mercury, Earth + Moon, partly greened Mars. v2 archived in `frames/archive/`
+  - Part 4 re-assembled with the new `cm_08`
 - Part 3 is reused in Track #1 Ep 1.1 *"Shattering Vesta"*; Part 4 in Ep 1.2 *"The Churn"*
 
 ---
 
 ## 5. Google Flow Workflow
 
-- **Account:** `daniecarde55@gmail.com` (PRO, `/u/2/`); visible watermark off; credits reset Jan 8
-- **Credits:** started at 1,050 → 858 after Part 0 → **about 762 after the 4 Part 1 clips** (check the real balance)
+- **Account:** `daniecarde55@gmail.com` (PRO, `/u/2/`); visible watermark off; credits reset Jan 8 at 8:58 PM
+- **Credits:** **666 Google Flow credits** remaining (verified 2026-12-25 13:01 PT, after all 16 clips of Parts 0 & 1)
 - **Settings:** Video → Frames (start frame), 16:9, 720p, 8s, x1, **Omni 1.2 Flash** (24 credits per clip)
   - Fallback: **Veo 3.1 - Lite** (10 credits per clip)
-- **Upload restriction:** the browser agent can only upload files inside its workspace root (`/home/dcar/projects/terraform-venus-mars`)
-  - Copy frames (no symlinks) into `../terraform-venus-mars/neon/out/tmp_partN_frames/` first
-  - Already staged there: `tmp_part0_frames/` and `tmp_part1_frames/`
-  - ⚠️ These staging folders are **not gitignored** in that repo. Don't commit them; archive them when done.
+- **Upload note:** browser subagents launched from this repo have workspace root `/home/dcar/projects/seeding-the-universe` and can upload frames directly from `videos/01-solar-system/<ep>/frames/` (no staging copy into `../terraform-venus-mars` needed anymore; clean up/archive old `tmp_part0_frames/` and `tmp_part1_frames/` in `../terraform-venus-mars/neon/out/` when convenient).
 - **Downloads:** Chrome saves to the drop-box `videos/clips/`. Then:
   1. Move each file into `<episode>/clips/`
   2. Rename to `<shot>_flow.mp4`
   3. Match files by the UUID suffix in the name (one file once came down as just `i.mp4`)
-- **Browser agent** (`Flow Credit Checker`, id `4b1e7c8a-…`) **stopped**: it hit HTTP 429 *"Individual quota reached"* at ~11:51 PT, resetting ~12:32 PT
-  - Part 1 clips `vs_05`–`vs_08` were **not finished**
-  - Motion prompts for all 8 Part 1 shots are in that agent's transcript (the message sent ~11:42 PT)
-  - The visual brief for each shot is also in `01-venus-shade-and-snow/script.md`
+- **Part 1 Flow project:** `https://flow.google.com/u/2/project/1d67ee20-b0e0-49c4-a152-cf0383368c98` (all 8 clips complete & downloaded).
+
+---
+
+## 5b. Local Video Pilot (MiniMax-H3, 2026-12-25)
+
+- Server: `../orn/start_comfy.sh` (ComfyUI @ `127.0.0.1:8188`); generator: `../misc/h3-minimax/probe_comfy.py`
+- **v1** (`--image` only, busy prompt): 11.2 min / 5.2s @ 896x512. Good for ~2.5s, then streams balloon into foam. Archived: `04-…/clips/archive/cm_05_h3_v1_unanchored.mp4`
+- **v2** (`--image F --last-image F` = same keyframe, calm "nearly still, thin streams" prompt, seed 1851): **7.7 min**, stable and faithful to the keyframe, subtle motion. In use as `cm_05_h3.mp4`
+- **Recipe for batch:** pin first+last frame to the keyframe, calm low-motion prompt, 896x512, 4 steps. Caveat: 5.2s clip is slowed ~3x to fill a ~16s shot; consider 8s (192 frames) renders
+- Owner to judge the v2 clip in context before batching Parts 2–4 overnight
 
 ---
 
 ## 6. Uncommitted Changes
 
 - **Modified:**
-  - `AGENTS.md`
-  - `canon/decisions.md`
   - `handoff.md`
-  - `pipeline/audio.py`
-  - `stories/character-and-action-bible.md`
-  - Part 0 `script.md`, `timeline.py`, and `audio/vo_*.mp3`
-- **New:** the `videos/01-solar-system/01-…` through `04-…` episode folders (`script.md`, `timeline.py`, `frames/`, `audio/`)
-- **Ignored by git:** `*.mp4`, `*.wav`, `archive/`, `.venv/`
+  - `videos/01-solar-system/04-cooling-mars-and-shepherd-titan/timeline.py` (rewritten `cm_08` prompt, seed `1941`)
+  - `videos/01-solar-system/04-cooling-mars-and-shepherd-titan/frames/cm_08.png` (v3)
+- **Ignored by git (local media updated):**
+  - Part 1 `clips/vs_05_flow.mp4`–`vs_08_flow.mp4` & `out/01-venus-shade-and-snow-20261225-130127.mp4`
+  - Part 4 `clips/cm_05_h3.mp4` & `out/04-cooling-mars-and-shepherd-titan-20261225-124553.mp4`
 
 **Suggested commit message** (owner must ask first):
 ```
-neon: lock character voice cast (Kokoro + edge-tts), animate Part 0, build Parts 1-4 explainers
+Part 4 cm_08 keyframe refresh and handoff update (Part 1 8/8 Flow, H3 pilot)
 ```
 
 ---
 
 ## 7. Next Steps (in order)
 
-1. **Finish Part 1 in Flow** (after the quota resets at ~12:32 PT, or with another account)
-   - Animate `vs_05`–`vs_08` from `../terraform-venus-mars/neon/out/tmp_part1_frames/`
-   - Move the clips into `01-venus-shade-and-snow/clips/`
-   - Run `python3 -m pipeline.assemble videos/01-solar-system/01-venus-shade-and-snow`
-   - Until then, the assembler can already use the 4 finished clips (missing shots fall back to Ken Burns stills)
-2. **View the 4 regenerated keyframes** (§4). Fix and regenerate any that are wrong before spending Flow credits on them:
-   - `python3 -m pipeline.keyframes <ep> --shots <id> --force`
-3. **Animate Parts 2–4 in Flow:** 24 clips × 24 credits = 576 credits
-   - About 762 credits are left, so this fits, but it's tight
-   - Option: use Veo 3.1 - Lite or local MiniMax-H3 for some shots
-4. **Owner review:** the owner should watch the renders and listen to the new cast. Ask for feedback on the voices and pacing.
-5. **Commit / push** when the owner asks (`e50311a` still needs pushing too).
-6. **Track #1 action episodes:** Ep 0.1 *"Breach at the Sahara Gate"* (Sola + NOVA) and Ep 1.1 *"Shattering Vesta"* (Vela + NOVA), reusing the Flow clips from Track #2.
+1. **Owner review:**
+   - Watch **Part 1** (`01-venus-shade-and-snow-20261225-130127.mp4` — now 8/8 Flow clips) and listen to the permanent voice cast.
+   - Watch **Part 4** (`04-cooling-mars-and-shepherd-titan-20261225-124553.mp4`), especially shot 6 (`cm_05_h3.mp4`, local MiniMax-H3 pilot) and shot 9 (`cm_08.png` v3 — Mars is still partly red; decide whether to keep or reroll greener).
+2. **Choose animation strategy for Parts 2–4 (24 clips remaining, or 23 keeping `cm_05_h3`):**
+   - **Flow Omni 1.2 Flash:** 24 × 24 = 576 credits (fits inside 666 credits, leaving ~90 credits until Jan 8).
+   - **Flow Veo 3.1 - Lite:** 24 × 10 = 240 credits (leaves ~426 credits for Track #1 action episodes).
+   - **Local MiniMax-H3 (pinned start+end):** 0 credits, ~8–12 min/clip overnight; saves all 666 Flow credits for Track #1 human/NOVA action episodes.
+   - **Hybrid:** Flow for hero shots (e.g. `vr_04`, `cm_08`, Mercury Forge), local H3 for calmer orbital vistas.
+3. **Commit / push** when the owner asks.
+4. **Track #1 action episodes:** Ep 0.1 *"Breach at the Sahara Gate"* (Sola + NOVA) and Ep 1.1 *"Shattering Vesta"* (Vela + NOVA), reusing Flow clips from Track #2.
 
 ---
 

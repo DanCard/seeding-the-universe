@@ -74,8 +74,8 @@ KEYFRAME_PROMPTS = {
         "Epic photorealistic 70mm IMAX deep-space wide shot of The Great Shepherd: golden-orange atmospheric moon Titan gliding majestically past sunlit ocean-blue terraformed Venus and its copper-tinted moon Mercury along a wide gravity-tug flyby trajectory against pitch-black starry space. Monumental orbital mechanics VFX, 16:9 widescreen, zero text.",
     ),
     "cm_08": (
-        940,
-        "Awe-inspiring photorealistic 70mm IMAX cosmic deep-space panorama showing three completely distinct lush blue-ocean and green-continent living planets lined up cleanly across pitch-black starry space: on the left a large blue-ocean emerald-land Venus with its small copper moon Mercury, in the center blue-and-white Earth with its Moon, and on the right a smaller fully terraformed blue-ocean and green-land Mars covered in white clouds and sparkling blue seas — with the bright golden twin stars of Alpha Centauri shining cleanly together in the upper right distance. 16:9 widescreen, zero text.",
+        1941,
+        "Awe-inspiring photorealistic 70mm IMAX cosmic deep-space panorama of three clearly different living planets in a row across pitch-black starry space. LEFT: Venus, a large pale cream-white cloud-wrapped ocean world with thick bright swirling clouds, narrow teal seas and a few long olive-green archipelago islands, NO Earth continents, with a small copper-orange cratered moon (Mercury) beside it. CENTER: Earth with its grey Moon, the African continent visible. RIGHT: a noticeably smaller Mars, rust-ochre highlands and deserts patched with green valleys, a long blue sea filling the giant Valles Marineris canyon and a round blue northern ocean, thin white clouds — still clearly reddish Mars, not Earth. Two bright golden twin stars of Alpha Centauri tiny in the upper right distance. 16:9 widescreen, zero text.",
     ),
 }
 
