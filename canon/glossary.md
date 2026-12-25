@@ -38,5 +38,6 @@ Shared names across all four Cosmic Ladder arcs. Add terms here only when they b
 - **The Daughter-AIs (Silent Gardeners):** Autonomous AI instances operating across light-years of separation on alien worlds.
 - **The Earth Assembly / The Terraforming Authority:** Human oversight bodies debating resource priorities.
 - **The Gardeners (*Sol-First*) vs. The Starfarers (*Star-Rail First*):** Competing coalitions over Mercury's Forge, Jupiter's Dippers, and Sol's resources.
-- **The Rewriters:** Bio-engineered human clades adapted for low-gravity, shaded, or alien worlds.
+- **The Rewriters:** Bio-engineered human clades adapted for low-gravity, shaded, or alien worlds—including **The Albedo Lineage** (ultrawhite high-reflectance porcelain skin, deep unnatural bright-blue photonic eyes, and rotating vivid unnatural yellow/red hair).
+- **The Sahara Glass Shard:** Blue-tinted fused-silica heirloom cut from the first Atlantic seawall by **Sola** (`YEAR +45`) and passed down across millennia through **Vela**, **Lyra**, and **Rhea**.
 - **The Ringwrights / Keepers of the Shade / The Forgers / Titan-folk / Relativistic Couriers:** Specialist orders maintaining the Cosmic Ladder's megastructures and living bridges across centuries.

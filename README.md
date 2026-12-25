@@ -13,6 +13,9 @@ seeding-the-universe/
 │   └── glossary.md                  # Shared names across Earth, Solar, Interstellar, and Galactic arcs
 ├── plans/                           # Master roadmaps & priority governance
 │   └── terraforming-the-universe.md # 4-Arc Cosmic Ladder plan, timelines & competing-priority matrix
+├── stories/                         # Character & Action Bible + multi-arc story outlines
+│   ├── character-and-action-bible.md # Albedo Lineage visual anchors, rivals & action pacing rules
+│   └── series-outline.md            # 4-Arc episode action outline (Sola -> Vela -> Lyra -> Rhea)
 ├── physics/                         # Runnable Python scripts backing every big number
 │   ├── earth_greening.py            # Arc 0: Sahara Inland Sea, fused-sand islands, salinity & Amazon P
 │   ├── mercury_rock_mars.py         # Coupled Mercury mass-driver & Mars braking spiral
