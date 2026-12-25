@@ -1,0 +1,10 @@
+# Video renders, raw clips, generated score beds, and archives stay local
+*.mp4
+*.mov
+*.mkv
+*.wav
+archive/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
