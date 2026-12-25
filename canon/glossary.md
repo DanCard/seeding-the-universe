@@ -34,7 +34,7 @@ Shared names across all four Cosmic Ladder arcs. Add terms here only when they b
 - **Starlifting:** Extracting hydrogen and heavy elements directly from aging stars to extend their lifetimes and harvest construction mass.
 
 ## People, AIs & Factions
-- **The Steward:** Sol's super-AI chartered to extend life across the Solar System and beyond.
+- **The Steward & NOVA:** Sol's super-AI chartered to extend life across the universe, embodied in the field across all four arcs by **NOVA**—an immortal ceramic-and-titanium female android partner (ultra-high-pitch female voice) who fights beside every generation of the Albedo Lineage.
 - **The Daughter-AIs (Silent Gardeners):** Autonomous AI instances operating across light-years of separation on alien worlds.
 - **The Earth Assembly / The Terraforming Authority:** Human oversight bodies debating resource priorities.
 - **The Gardeners (*Sol-First*) vs. The Starfarers (*Star-Rail First*):** Competing coalitions over Mercury's Forge, Jupiter's Dippers, and Sol's resources.

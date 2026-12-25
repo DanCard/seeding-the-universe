@@ -2,7 +2,7 @@
 
 > **Tone:** High-action, kinetic hard-sci-fi (*Mad Max* + *The Martian* + *Interstellar* + *Alita*).
 > **Core Cast Rule:** **Female-led action across every era**—no old-men senators debating at podiums. Competing priorities play out through high-stakes physical confrontations between fierce, capable women in cockpits, canyons, floodgates, and orbital tracks.
-> **Visual Anchor:** **The Albedo Lineage**—a multi-millennia line of mother-to-daughter Rewriter descendants sharing **ultrawhite / porcelain-luminous skin** and **deep unnatural bright-blue eyes**, with **rotating vivid unnatural hair colors** (bright yellow, bright red, etc.) distinguishing each era.
+> **Visual Anchor:** **The Albedo Lineage** (mother-to-daughter Rewriter heroines with ultrawhite skin, piercing bright-blue eyes, and rotating bright yellow / bright red hair) paired across every era with **NOVA**—an immortal, sleek ceramic-and-titanium **female android** embodiment of The Steward (voiced by our ultra-high-pitch `NOVA` voice).
 
 ---
 
@@ -36,7 +36,26 @@
 
 ---
 
-## 2. Reusable AI Image / Video Prompt Anchors (For Visual Consistency)
+## 2. NOVA — Recurring Female Android Partner (Arc 0 → Arc III)
+
+1. **Identity:** Physical ceramic-and-titanium female android avatar of **The Steward**, operating beside every generation of the Albedo Lineage—from **Sola** (`YEAR +45`) to **Vela** (`YEAR +395`) to **Lyra** (`YEAR +1,480`) to **Rhea** (`YEAR +4,500+`).
+2. **Voice:** Ultra-high-pitch luminous female (**`NOVA`** = `AriaNeural +22Hz`).
+3. **Emotional Arc:** She remembers Sola when flying wingman for Sola's descendant centuries later—watching the exact same blue Sahara-glass shard pass mother-to-daughter across millennia, becoming the living memory of humanity's journey.
+4. **Hard-Sci-Fi Rationale (When Humanoid Robots Make Sense vs. Don't):**
+   - *Keep heavy industry non-humanoid:* Tracked canyon excavators, six-legged spider-welders, gantry cranes, and mass-driver crawlers stay specialized industrial machines.
+   - *Use humanoid androids where human ergonomics & trust matter:* One humanoid frame steps straight into any human cockpit, EVA airlock, floodgate control bay, or rescue skiff; survives vacuum/Mercury's `703 K` crust and pulls `50 g` emergency burns; handles Earth megacity disaster rescues; and prepares alien habitats / mentors first colonists on Alpha Centauri.
+   - *Expanded Android Cast:* Alongside **NOVA**, frontier crews include specialist **Proxy / Warden** androids (high-G rail couriers, Venus Shade wardens, colony caretakers) and Arc III's sleek obsidian-and-gold android rival **Echo-7**.
+5. **Signature Visual Tell — Sinusoidal Eye Glow (Instant Human vs. Android Distinction):**
+   - **Albedo Rewriter Humans (Sola, Vela, Lyra, Rhea):** Deep, **steady** piercing bright-blue irises (biological photonic reflectors—intense, never self-pulsing).
+   - **Humanoid Androids (NOVA, Wardens, Echo-7):** Smooth **sinusoidal breathing glow** in their optical irises (`~0.5 Hz` calm 2-second sine wave in cyan for NOVA/Wardens, amber-gold for Echo-7—accelerating subtly to `~1.5–2 Hz` under heavy combat/compute load).
+   - **In-universe rationale:** Functions as both an active optical lidar/telemetry heartbeat and an Earth-mandated human-safety transparency cue so humans can always distinguish an android at a glance.
+   - **Video-gen tip:** Emphasize the smooth sinusoidal iris pulse in **close-ups and medium shots** (where eyes are clearly visible to Google Flow / H3).
+6. **AI Prompt Anchor (NOVA):**
+   - `"sleek high-tech humanoid female android with polished matte-white ceramic armor plating, exposed brushed-titanium articulated neck and shoulder joints, luminous expressive synthetic alabaster face, glowing electric-cyan optical irises pulsing smoothly in a slow rhythmic sine-wave glow, agile aerospace frame, hard sci-fi robotics realism"`
+
+---
+
+## 3. Reusable AI Image / Video Prompt Anchors (For Visual Consistency)
 
 Copy these exact appearance phrases into `timeline.py` keyframe and Google Flow prompts so faces stay razor-consistent across shots:
 
@@ -47,7 +66,7 @@ Copy these exact appearance phrases into `timeline.py` keyframe and Google Flow 
 
 ---
 
-## 3. Five Action-First Directing Rules
+## 4. Five Action-First Directing Rules
 
 1. **Zero Senate Podiums:** Never cut to politicians voting in a chamber. Show the budget/priority war *physically*—a cut thruster shipment, a hijacked Forge relay, a sabotaged floodgate, an unauthorized rail launch.
 2. **Cold-Open Action (`0:00–0:20`):** Start every episode *in medias res* with alarms, sparks, roaring water, or high-G thrust. Deliver physics context dynamically while the heroine is actively fighting for survival.

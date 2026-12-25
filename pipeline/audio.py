@@ -22,9 +22,11 @@ from pathlib import Path
 import edge_tts
 import numpy as np
 
-# Canon voice roster (higher-pitched female leads + optional alternating male voices)
+# Canon voice roster (higher-pitched female leads + ultra-high NOVA/ANA + alternating male voices)
 VOICES: dict[str, tuple[str, str, str]] = {
     "EMMA":   ("en-US-EmmaMultilingualNeural",   "+0%", "+8Hz"),
+    "NOVA":   ("en-US-AriaNeural",               "+2%", "+22Hz"),  # ultra-high-pitched luminous female
+    "ANA":    ("en-US-AnaNeural",                "+0%", "+6Hz"),   # naturally ultra-high youthful female
     "AVA":    ("en-US-AvaMultilingualNeural",    "+0%", "+4Hz"),
     "ARIA":   ("en-US-AriaNeural",               "+0%", "+6Hz"),
     "JENNY":  ("en-US-JennyNeural",              "+0%", "+5Hz"),
