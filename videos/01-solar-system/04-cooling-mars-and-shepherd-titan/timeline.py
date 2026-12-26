@@ -16,7 +16,7 @@ SCORE_DURATION = 180.0
 #   VELA (Red-Hair Orbital Heroine) · SOLA (Yellow-Hair Biosphere Heroine) · RYAN (Modern British Flight Director)
 DIALOGUE = [
     ("vo_01_magma.mp3", [
-        ("ARTHUR", "By year six fifty, Mars sits at one point two zero AU, enlarged to zero point four two g — yet its entire surface glows as a two-thousand-three-hundred-fifty-eight-Kelvin ocean of molten basalt. How do you cool a magma world in centuries instead of millennia?", 0.0),
+        ("ARTHUR", "By year six fifty, Vesta's ring has grown Mars to zero point four two g at one point two zero AU without boiling it away — yet settling heat and ring glow still leave its surface a two-thousand-three-hundred-fifty-eight-Kelvin ocean of molten basalt. How do you cool a magma world in centuries instead of millennia?", 0.0),
     ]),
     ("vo_02_steam.mp3", [
         ("NOVA", "Rule number one: keep Mars one hundred percent dry until the mantle freezes solid. Drop water onto exposed lava and you trigger an opaque two-hundred-eighty-watt-per-square-meter steam greenhouse — trapping planetary heat for one point four million years.", 0.0),

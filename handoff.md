@@ -1,16 +1,12 @@
 # Session Handoff: SEEDING THE UNIVERSE
 
-*Last updated: 2026-12-25 ~15:53 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
+*Last updated: 2026-12-26 ~09:24 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
 
 ---
 
 ## 1. Repo State
 
-- **GitHub:** `https://github.com/DanCard/seeding-the-universe` (`main`, public)
-- **Commits:**
-  - `882056a` — on `origin/main`
-  - `59d745d` — local on `main` (not yet pushed: Part 4 `cm_08` refresh + handoff)
-  - Uncommitted work: **Fusion-Compressed Arc I Timeline** across physics, canon, story docs, and Parts 0–4 (see §6). Commit only when the owner asks.
+- **GitHub:** `https://github.com/DanCard/seeding-the-universe` (`main`, public) — **synced with `origin/main`**
 - **Read-only predecessor repos:** `../terraform-venus-mars` (`master` @ `68f1306`), `../colonize-other-solar-systems`
 
 ---
@@ -76,8 +72,8 @@
 | 0 | `00-ai-and-the-cost-collapse` | `…-20261225-155029.mp4` | 127.2s | ✅ **8/8 Flow clips** *(compressed timeline VO/HUD)* |
 | 1 | `01-venus-shade-and-snow` | `…-20261225-155101.mp4` | 139.4s | ✅ **8/8 Flow clips** *(compressed timeline VO/HUD)* |
 | 2 | `02-mercury-the-double-engine` | `…-20261225-155134.mp4` | 139.7s | Stills only *(compressed timeline VO/HUD)* |
-| 3 | `03-vesta-and-the-sandbag-ring` | `…-20261225-155207.mp4` | 155.5s | Stills only *(compressed timeline VO/HUD)* |
-| 4 | `04-cooling-mars-and-shepherd-titan` | `…-20261225-155246.mp4` | 151.7s | 1/8 local H3 clip (`cm_05_h3.mp4`); exact-scale `cm_08` v5; rest stills |
+| 3 | `03-vesta-and-the-sandbag-ring` | `…-20261226-091632.mp4` | 156.3s | Stills only *(compressed timeline + Part 3→4 heat bridge)* |
+| 4 | `04-cooling-mars-and-shepherd-titan` | `…-20261226-091710.mp4` | 154.6s | 1/8 local H3 clip (`cm_05_h3.mp4`); exact-scale `cm_08` v5; Part 3→4 heat bridge; rest stills |
 
 - Older renders are in each `out/archive/`; replaced keyframes are in `frames/archive/`
 - **Keyframes checked (12:20–14:44 PT):** `me_07`, `vr_04`, `cm_05` approved as-is
@@ -153,6 +149,7 @@ Compress Arc I timeline with early fusion (Venus +450, Mars +1,100) and fix cm_0
   - Reddit post (title locked): `plans/reddit-mars-venus-post.md`
   - Stories: `stories/character-and-action-bible.md`, `stories/series-outline.md`
   - Technical notes: `notes/fusion-timeline-compression.md`
+  - YouTube publishing kit (Parts 0–1 metadata + thumbnails): `videos/01-solar-system/youtube-publishing.md`
 - **Physics scripts:** `physics/` (`earth_greening`, `mercury_rock_mars`, `orbital_sandbag_ring`, `hot_mars`, `ganymede_mass_accel_plan`, `venus_fast`, `interstellar_physics`)
 - **Pipeline commands** (run from the repo root):
   - Keyframes: `python3 -m pipeline.keyframes <ep> [--shots ID ...] [--force]`

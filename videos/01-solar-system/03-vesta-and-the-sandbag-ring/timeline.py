@@ -37,7 +37,7 @@ DIALOGUE = [
         ("VIKTOR", "Mars's gravity binds Vesta's ring one hundred times tighter than the braking force. By aiming roughly sixty four percent of incoming rock at the trailing side and thirty six percent at the leading side, we balance spin while pulling Mars steadily inward to one point two zero AU in just five hundred years.", 0.0),
     ]),
     ("vo_08_rain.mp3", [
-        ("VELA", "Cooled rock slowly loses orbit from the ring's inner edge and rains gently down onto Mars at under three point five kilometers per second — below escape speed, with zero splash erosion. Next: how we beat the six-thousand-year cooling trap.", 0.0),
+        ("VELA", "Rock slows from the ring's inner edge and rains onto Mars below three point five kilometers per second — zero splash erosion, though orbital settling and ring glow still leave Mars a glowing magma ocean. Next: how we beat the six-thousand-year cooling trap.", 0.0),
     ]),
     ("vo_09_end.mp3", [
         ("ARTHUR", "Shatter one asteroid — and catch two worlds of rock without a single splash.", 0.0),
