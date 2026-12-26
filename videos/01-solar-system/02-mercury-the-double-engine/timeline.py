@@ -19,22 +19,22 @@ DIALOGUE = [
         ("ARTHUR", "The Solar System hands us two giant orbital problems at once: Mars is too small and too cold at one point five two AU, while scorched iron-rich Mercury sits wasted next to the Sun. One single engine solves both.", 0.0),
     ]),
     ("vo_02_forge.mp3", [
-        ("NOVA", "Mercury's solar swarm harvests five point five four zettawatts — one point four five hundred-thousandths of the Sun's total light — feeding twin hundred-kilometer superconducting mass drivers carved straight into Mercury's crust.", 0.0),
+        ("NOVA", "Mercury's solar swarm harvests eleven point three zettawatts — three hundred-thousandths of the Sun's total light — feeding twin hundred-kilometer superconducting mass drivers carved straight into Mercury's crust.", 0.0),
     ]),
     ("vo_03_rock.mp3", [
-        ("VIKTOR", "Why burn precious Jovian ice as rocket fuel? Instead, Mercury mines twelve point seven percent of its own crust — forty two sextillion kilograms of dense iron rock — and fires it backward at up to one hundred eight kilometers per second.", 0.0),
+        ("VIKTOR", "Why burn precious Jovian ice as rocket fuel? Instead, Mercury mines thirteen percent of its own crust — forty three sextillion kilograms of dense iron rock — and fires it backward at up to one hundred eight kilometers per second.", 0.0),
     ]),
     ("vo_04_spiral.mp3", [
-        ("VELA", "Every shot kicks Mercury forward into a higher solar orbit. Over one thousand years, pure Newtonian recoil spirals Mercury outward from point three eight seven to point seven two three AU — conserving one hundred percent of Jupiter's ice for living oceans.", 0.0),
+        ("VELA", "Every shot kicks Mercury forward into a higher solar orbit. Over just five hundred years, pure Newtonian recoil spirals Mercury outward from point three eight seven to point seven two three AU — conserving one hundred percent of Jupiter's ice for living oceans.", 0.0),
     ]),
     ("vo_05_stream.mp3", [
         ("RYAN", "Now follow the exhaust. Those iron-rich rock packets climb across the inner Solar System — tilted cleanly out of Earth's orbital plane for safety — and arrive head-on at Mars's orbit traveling forty-five kilometers per second.", 0.0),
     ]),
     ("vo_06_braking.mp3", [
-        ("ARTHUR", "Because Mercury's rock hits Mars head-on against its orbit, it delivers sixty-four to seventy-seven percent of the braking needed to drop Mars inward to one point two zero AU — relaxing Jupiter's moon-rock stream and warming Mars permanently.", 0.0),
+        ("ARTHUR", "Because Mercury's rock hits Mars head-on against its orbit, it delivers roughly seventy percent of the braking needed to drop Mars inward to one point two zero AU — pairing with fusion-driven Jovian moon miners to warm Mars permanently.", 0.0),
     ]),
     ("vo_07_wedding.mp3", [
-        ("NOVA", "After a millennium of thrust, Mercury arrives at Venus — twelve point seven percent lighter, glowing faintly copper-grey — and slips smoothly into a three-hundred-thousand-kilometer orbit as Venus's permanent tide-raising moon.", 0.0),
+        ("NOVA", "After five centuries of thrust, Mercury arrives at Venus by year seven hundred — thirteen percent lighter, glowing faintly copper-grey — and slips smoothly into a three-hundred-thousand-kilometer orbit as Venus's permanent tide-raising moon.", 0.0),
     ]),
     ("vo_08_catch.mp3", [
         ("VELA", "Mercury now gives Venus real tides and total solar eclipses. Yet one terrifying problem remains at Mars: forty-five-kilometer-per-second rock carries sixty-two times Mars's escape energy. Next: how shattering Vesta catches it without blowing Mars apart.", 0.0),
@@ -83,14 +83,14 @@ TIMELINE = [
     Shot(
         "card", 3.5,
         lines=("MOVING MERCURY", "WITH ITS OWN ROCK"),
-        subtitle="SEEDING THE UNIVERSE  ·  PART 2: THE DOUBLE ENGINE  ·  YEAR +400 -> +1,500",
+        subtitle="SEEDING THE UNIVERSE  ·  PART 2: THE DOUBLE ENGINE  ·  YEAR +150 -> +700",
         fade_in=0.5, fade_out=0.4,
         label="1. Cold Open Title Card",
     ),
     Shot(
         "visual", 8.0,
         clip_name="me_01", still_name="me_01.png", vo_name="vo_01_puzzle.mp3",
-        banner_title="THE COUPLED PUZZLE  ·  YEAR +400",
+        banner_title="THE COUPLED PUZZLE  ·  YEAR +150",
         banner_sub="TWO PLANETS OUT OF PLACE · ONE SINGLE ENGINE",
         hud_lines=("MERCURY: 0.387 AU -> 0.723 AU", "MARS: 1.524 AU -> 1.200 AU"),
         hud_color="0xFFB347",
@@ -100,9 +100,9 @@ TIMELINE = [
     Shot(
         "visual", 8.0,
         clip_name="me_02", still_name="me_02.png", vo_name="vo_02_forge.mp3",
-        banner_title="THE SOLAR FORGE  ·  5.54 ZETTAWATTS",
+        banner_title="THE SOLAR FORGE  ·  11.3 ZETTAWATTS",
         banner_sub="TWIN 100-KM SUPERCONDUCTING MASS DRIVERS",
-        hud_lines=("SOLAR HARVEST: 1.45 x 10^-5 L_SUN", "1,000-YEAR CONTINUOUS THRUST"),
+        hud_lines=("SOLAR HARVEST: 2.95 x 10^-5 L_SUN", "500-YEAR CONTINUOUS THRUST"),
         hud_color="0x5CE1E6",
         ken_burns="pan_right",
         label="3. Mercury's Solar Forge (NOVA)",
@@ -111,8 +111,8 @@ TIMELINE = [
         "visual", 8.0,
         clip_name="me_03", still_name="me_03.png", vo_name="vo_03_rock.mp3",
         banner_title="FIRE THE ROCK, SAVE THE ICE",
-        banner_sub="12.7% OF MERCURY LAUNCHED RETROGRADE",
-        hud_lines=("ROCK MASS: 4.20 x 10^22 KG", "MUZZLE SPEED: 108.4 -> 74.3 KM/S"),
+        banner_sub="13.0% OF MERCURY LAUNCHED RETROGRADE",
+        hud_lines=("ROCK MASS: 4.29 x 10^22 KG", "MUZZLE SPEED: 108.4 -> 74.3 KM/S"),
         hud_color="0xFFB347",
         ken_burns="zoom_out",
         label="4. Firing Iron-Rich Rock (VIKTOR)",
@@ -120,7 +120,7 @@ TIMELINE = [
     Shot(
         "visual", 8.0,
         clip_name="me_04", still_name="me_04.png", vo_name="vo_04_spiral.mp3",
-        banner_title="NEWTONIAN RECOIL  ·  YEAR +400 -> +1,400",
+        banner_title="NEWTONIAN RECOIL  ·  YEAR +150 -> +650",
         banner_sub="MERCURY SPIRALS OUTWARD TO VENUS'S ORBIT",
         hud_lines=("ORBIT: 0.387 AU -> 0.723 AU", "JOVIAN ICE CONSERVED: 100%"),
         hud_color="0x57E389",
@@ -142,7 +142,7 @@ TIMELINE = [
         clip_name="me_06", still_name="me_06.png", vo_name="vo_06_braking.mp3",
         banner_title="BRAKING MARS TO 1.20 AU",
         banner_sub="MERCURY ROCK SUPPLIES 64-77% OF MARS BRAKING",
-        hud_lines=("JOVIAN PERIHELION: 0.25 -> 0.64 AU", "MARS SUNLIGHT INCREASED +61%"),
+        hud_lines=("JOVIAN PERIHELION: 0.25 -> 0.65 AU", "FUSION JOVIAN MINERS · +61% SUN"),
         hud_color="0xFFB347",
         ken_burns="pan_right",
         label="7. Braking Mars to 1.20 AU (ARTHUR)",
@@ -150,9 +150,9 @@ TIMELINE = [
     Shot(
         "visual", 8.0,
         clip_name="me_07", still_name="me_07.png", vo_name="vo_07_wedding.mp3",
-        banner_title="THE WEDDING  ·  YEAR +1,500",
+        banner_title="THE WEDDING  ·  YEAR +700",
         banner_sub="MERCURY CAPTURED INTO VENUS ORBIT",
-        hud_lines=("FINAL MERCURY: 87.3% MASS · 2,268 KM", "ORBIT: 300,000 KM · TOTAL ECLIPSES"),
+        hud_lines=("FINAL MERCURY: 87.0% MASS · 2,264 KM", "ORBIT: 300,000 KM · TOTAL ECLIPSES"),
         hud_color="0x57E389",
         ken_burns="zoom_out",
         label="8. The Wedding at Venus (NOVA)",

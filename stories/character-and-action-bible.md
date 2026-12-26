@@ -22,7 +22,7 @@
 
 ### Core Ideological Tension: *"Change the Worlds vs. Change Ourselves"*
 1. **Baseline Purists / Gardeners:** *"Bend dead worlds until they look like Earth so humans never have to alter their DNA."*
-2. **Radical Rewriters:** *"Why spend 1,850 years rebuilding Mars when we can edit our children in one generation to thrive in thin air, high radiation, or zero-G?"*
+2. **Radical Rewriters:** *"Why spend 1,100 years rebuilding Mars when we can edit our children in one generation to thrive in thin air, high radiation, or zero-G?"*
 3. **The Albedo Lineage's Synthesis (Series Heart):** **Both.** Edit ourselves just enough to survive building the frontier—while still terraforming living oceans and forests so **all of Earth's biosphere** (coral, trees, wildlife, not just engineered humans) spreads across the universe.
 
 ### Generation Roster (Rotating Unnatural Hair Colors)
@@ -72,7 +72,7 @@ Copy these exact appearance phrases into `timeline.py` keyframe and Google Flow 
 1. **Zero Senate Podiums:** Never cut to politicians voting in a chamber. Show the budget/priority war *physically*—a cut thruster shipment, a hijacked Forge relay, a sabotaged floodgate, an unauthorized rail launch.
 2. **Cold-Open Action (`0:00–0:20`):** Start every episode *in medias res* with alarms, sparks, roaring water, or high-G thrust. Deliver physics context dynamically while the heroine is actively fighting for survival.
 3. **Hard-Physics Ticking Clocks:** Every climax is anchored by a real script-verified number:
-   - `0.56 Sv` intake torrent · `8,637 km` Vesta Roche fracture · `2,258 K` Sandbag Ring shear · `1,000 g` Jovian Rail ignition · `180 yr` Venus Shade collapse.
+   - `0.56 Sv` intake torrent · `8,637 km` Vesta Roche fracture · `2,251 K` Sandbag Ring shear · `1,000 g` Jovian Rail ignition · `180 yr` Venus Shade collapse.
 4. **Win With Physics, Not Magic Weapons:** Heroines outsmart rivals using orbital mechanics, thermal shock, tidal gravity shear, finless rail aerodynamics, or relativistic time dilation.
 5. **Tight `2–3 Min` Beat Structure:**
    - **Beat 1 (`0:00–0:20`):** Immediate physical crisis + iconic close-up on ultrawhite face & bright-blue eyes.

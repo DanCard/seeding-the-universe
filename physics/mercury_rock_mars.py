@@ -7,7 +7,8 @@ Run:  python3 neon/scripts/mercury_rock_mars_neon.py
 Checks:
   1. Mercury spiral (0.387 -> 0.723 AU) firing rock retrograde onto Mars transfer
      orbits, with and without Quaoar's ~4% assist.
-  2. Mercury's solar power swarm requirement over 1,000 yr, remaining mass/radius,
+  2. Mercury's solar power swarm requirement over 500 yr (compressed fusion-assisted
+     timeline, Years +150 -> +650), remaining mass/radius,
      and whether Mercury still causes total solar eclipses from Venus.
   3. Mars braking momentum budget: how much of Mars's 1.524 -> 1.20 AU move
      comes from Mercury's retrograde rock vs. Jupiter's Stream, and how much
@@ -70,7 +71,9 @@ def hr(title):
     print(f"\n=== {title} " + "=" * max(4, 72 - len(title)))
 
 
-def integrate_mercury(use_quaoar=True, years=1000, steps=10000):
+DELIV_YEARS = 500  # Compressed fusion-assisted timeline (Years +150 -> +650)
+
+def integrate_mercury(use_quaoar=True, years=DELIV_YEARS, steps=10000):
     """Integrate Mercury spiralling from 0.387 -> 0.723 AU while Mars spirals
     1.524 -> 1.20 AU concurrently over `years`.
 
@@ -93,7 +96,7 @@ def integrate_mercury(use_quaoar=True, years=1000, steps=10000):
     v_rel_mars_list = []
     v_arr_mars_list = []
 
-    # Approximate Mars's instantaneous radius and mass linearly over the 1,000 yr
+    # Approximate Mars's instantaneous radius and mass linearly over the delivery window
     m_mars_est_final = M_MARS + JUP_ROCK + 4.3e22
 
     # Advance Mercury by small dv_step until a_m reaches A_VENUS
@@ -167,28 +170,28 @@ def integrate_mercury(use_quaoar=True, years=1000, steps=10000):
 
 
 hr("1. Mercury mass drivers firing rock retrograde toward Mars (0.387 -> 0.723 AU)")
-for label, use_q in (("With Quaoar (~4% assist, 169 passes)", True),
+for label, use_q in ((f"With Quaoar (~2% assist over {DELIV_YEARS} yr)", True),
                      ("Mercury mass drivers ONLY (no Quaoar)", False)):
-    res = integrate_mercury(use_quaoar=use_q, years=1000)
+    res = integrate_mercury(use_quaoar=use_q, years=DELIV_YEARS)
     print(f"\n[{label}]")
     print(f"  Rock fired:       {res['m_fired']:.3e} kg ({res['frac_lost']*100:.2f}% of Mercury)")
-    print(f"  Mass flow rate:   {res['m_fired']/(1000*YEAR)/1e12:.2f} billion t/s "
-          f"(compare Jovian Stream: {JUP_ROCK/(1000*YEAR)/1e12:.2f} billion t/s)")
+    print(f"  Mass flow rate:   {res['m_fired']/(DELIV_YEARS*YEAR)/1e12:.2f} billion t/s "
+          f"(compare Jovian Stream: {JUP_ROCK/(DELIV_YEARS*YEAR)/1e12:.2f} billion t/s)")
     print(f"  Muzzle speed:     {res['v_launch_start']/1e3:.1f} -> {res['v_launch_end']/1e3:.1f} km/s "
           f"(avg {res['v_launch_avg']/1e3:.1f} km/s)")
-    print(f"  Launch energy:    {res['e_launch']:.2e} J  ({res['p_launch']:.2e} W over 1,000 yr "
+    print(f"  Launch energy:    {res['e_launch']:.2e} J  ({res['p_launch']:.2e} W over {DELIV_YEARS} yr "
           f"= {res['p_launch']/L_SUN:.2e} L_Sun)")
     print(f"  Mars head-on rel: {res['v_rel_start']/1e3:.1f} -> {res['v_rel_end']/1e3:.1f} km/s "
           f"(avg {res['v_rel_avg']/1e3:.1f} km/s)")
     print(f"  Mars arrival spd: {res['v_arr_start']/1e3:.1f} -> {res['v_arr_end']/1e3:.1f} km/s "
           f"(avg {res['v_arr_avg']/1e3:.1f} km/s)")
-    print(f"  Mars Ring catch:  {res['e_arr_mars']:.2e} J  ({res['p_arr_mars']:.2e} W over 1,000 yr)")
+    print(f"  Mars Ring catch:  {res['e_arr_mars']:.2e} J  ({res['p_arr_mars']:.2e} W over {DELIV_YEARS} yr)")
 
-# Use the Quaoar-assisted baseline (canon keeps Quaoar at ~4%)
-base = integrate_mercury(use_quaoar=True, years=1000)
+# Use the Quaoar-assisted baseline
+base = integrate_mercury(use_quaoar=True, years=DELIV_YEARS)
 merc_rock = base["m_fired"]
 
-hr("2. Mercury after arriving at Venus (~Year 1,500): eclipses & tides")
+hr("2. Mercury after arriving at Venus (~Year +700): eclipses & tides")
 # Excavating silicate mantle/crust (3500 kg/m^3) leaves Mercury slightly denser
 vol_merc_0 = (4 / 3) * math.pi * R_MERC ** 3
 vol_lost = merc_rock / RHO_MERC_CRUST
@@ -257,13 +260,13 @@ for q_au in (0.25, 0.40, 0.55, 0.65, 0.75, 0.85, 1.00):
     p_jup = JUP_ROCK * (v_mars_avg - vt_m)
     tot_p_pct = (base["p_brake_mars"] + p_jup) / p_need_final * 100
     e_jup = 0.5 * JUP_ROCK * arr_j ** 2
-    p_tot = (e_jup + base["e_arr_mars"]) / (1000 * YEAR)
+    p_tot = (e_jup + base["e_arr_mars"]) / (DELIV_YEARS * YEAR)
     rad_area = p_tot / (2 * SIGMA * 1500 ** 4)
     print(f"{q_au:6.2f}AU {v_inf_j/1e3:8.1f}km/s {p_jup/JUP_ROCK/1e3:8.2f}km/s {tot_p_pct:7.0f}% "
           f"{arr_j/1e3:6.1f}km/s {e_jup:10.2e} {p_tot:10.2e}W {rad_area/A_mars_new:8.1f}x")
 
 
-def coupled_mars_spiral(q_jup_au, use_quaoar=True, years=1000, steps=5000):
+def coupled_mars_spiral(q_jup_au, use_quaoar=True, years=DELIV_YEARS, steps=5000):
     """Exact coupled step-by-step integration of Mercury (0.387 -> 0.723 AU) and
     Mars (1.524 -> a_mars_end) simultaneously receiving both Mercury's retrograde
     rock and Jupiter's Stream (perihelion q_jup_au)."""

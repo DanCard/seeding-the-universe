@@ -24,24 +24,24 @@
 
 ---
 
-## Arc I — Home System (`YEAR +395 → +1,850`) · Heroine: **Vela** *(Bright Red Hair)*
+## Arc I — Home System (`YEAR +145 → +1,100`) · Heroine: **Vela** *(Bright Red Hair)*
 
-### Episode 1.1 — *"SHATTERING VESTA"* (`YEAR +395`)
+### Episode 1.1 — *"SHATTERING VESTA"* (`YEAR +145`)
 1. **Cold Open (`0:00–0:20`):**
    - Zero-G cockpit alarms screaming. **Vela** (descendant of Sola—ultrawhite skin, **unnatural bright red hair** whipping in zero-G, piercing bright-blue eyes, Sahara-glass shard tethered to her chest plate) weaves her agile tug-skiff between collapsing basalt cliff walls as **4 Vesta** crosses Mars's **`8,637 km` Roche limit**.
 2. **The Stakes & Rival:**
    - **Kira**, a ruthless **Starfarer** strike commander, drops three boarding cutters onto Vesta's equator to rip off its `6 EW` fusion thruster arrays—claiming humanity needs those engines for Jupiter's **Jovian Rail**, not Mars's ring.
-   - If Kira steals the engines before Vesta drops to `8,000 km`, Vesta won't shatter cleanly into the **`5,000–20,000 km` Sandbag Ring**—and Mars's entire `1,000-year` rock delivery fails!
+   - If Kira steals the engines before Vesta drops to `8,000 km`, Vesta won't shatter cleanly into the **`5,000–28,000 km` Sandbag Ring**—and Mars's entire `500-year` rock delivery fails!
 3. **Escalation & Physics Action:**
    - Dogfight inside a planetoid literally ripping itself apart in real time: mountain-sized basalt blocks detach upward in slow-motion tidal shear as Mars looms gigantic below.
    - Pulling **`12 g` vascular-reinforced snap-turns** that black out baseline interceptors, Vela lures Kira's flagship into a collapsing equatorial chasm, using Vesta's own rising tidal pull and a timed thruster burst to shear off Kira's docking claws while riding a tumbling `500-meter` monolith out of the fracture zone!
 4. **Climax & Payoff:**
    - Vesta unzips cleanly into **`2.12 × 10²⁰ kg`** of glittering rock and iron circling Mars.
-   - First salvo of Mercury and Jovian buckshot streaks tangentially into the ring at `45 km/s`—igniting Mars's blazing **`2,258 K` golden Saturn ring** with **zero splash into space**.
+   - First salvo of Mercury and Jovian buckshot streaks tangentially into the ring at `45 km/s`—igniting Mars's blazing **`2,251 K` golden Saturn ring** with **zero splash into space**.
    - Close-up on Vela's bright-blue eyes reflecting the newborn ring of fire: *"Mars has its shield."*
 
-### Episode 1.2 — *"THE CHURN"* (`YEAR +1,750`, Action Follow-Up)
-1. **Action Hook:** Vela's grand-niece leads a massive robotic **Dry Churn & Terrace** crawler convoy across Mars's cooling `1,500 K` basalt crust, outrunning a sudden mantle-vent eruption while sculpting the shoreline of Mars's future `45%` ocean before the Snowbank rains down (`~Year +1,850`).
+### Episode 1.2 — *"THE CHURN"* (`YEAR +1,010`, Action Follow-Up)
+1. **Action Hook:** Vela's descendant leads a massive fusion-powered robotic **Dry Churn & Terrace** crawler convoy across Mars's cooling `1,500 K` basalt crust, outrunning a sudden mantle-vent eruption while sculpting the shoreline of Mars's future `45%` ocean before the Snowbank rains down (`~Year +1,100`).
 
 ---
 

@@ -1,6 +1,6 @@
 # Session Handoff: SEEDING THE UNIVERSE
 
-*Last updated: 2026-12-25 ~13:02 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
+*Last updated: 2026-12-25 ~15:53 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
 
 ---
 
@@ -8,8 +8,9 @@
 
 - **GitHub:** `https://github.com/DanCard/seeding-the-universe` (`main`, public)
 - **Commits:**
-  - `882056a` — on `origin/main` (character voice cast, Part 0 animated, Parts 1–4 built)
-  - Small uncommitted working tree (see §6). Commit only when the owner asks.
+  - `882056a` — on `origin/main`
+  - `59d745d` — local on `main` (not yet pushed: Part 4 `cm_08` refresh + handoff)
+  - Uncommitted work: **Fusion-Compressed Arc I Timeline** across physics, canon, story docs, and Parts 0–4 (see §6). Commit only when the owner asks.
 - **Read-only predecessor repos:** `../terraform-venus-mars` (`master` @ `68f1306`), `../colonize-other-solar-systems`
 
 ---
@@ -30,6 +31,13 @@
 6. **Part 1 is now fully animated (8/8 Flow clips):** `vs_05`–`vs_08` were already generated in the Flow project; downloaded, filed, and assembled (`…-20261225-130127.mp4`).
 7. **Keyframe review + `cm_08` v3:** checked `me_07`, `vr_04`, `cm_05`, `cm_08`; rewrote & regenerated `cm_08` (seed `1941`).
 8. **Local MiniMax-H3 pilot on `cm_05`:** tested pinned start+end frame recipe (7.7 min, 896×512, 5.2s) and assembled into Part 4 for owner comparison.
+9. **Exact-scale `cm_08` v5:** composited Earth (`388 px`), Venus (`368 px` = `95%` of Earth, alien continents + copper Mercury `1.31×` Moon), and rebuilt Mars (`240 px` = `61.8%` of Earth).
+10. **Fusion-Compressed Arc I Timeline (owner approved, 2026-12-25):**
+    - Early compact D–D / D–³He fusion unlocks outer-system construction centuries sooner (fusion **Jupiter Dippers**, Galilean moon miners, Mars `76 TW` Dry Churn).
+    - **Venus seas by `YEAR +450`** (`+100 → +450`, 1,100 yr earlier); **The Wedding (Mercury capture) by `YEAR +700`** (`87.0%` mass, `2,264 km`, `0.86°` eclipses).
+    - **Phase 0 Vesta (`YEAR +100 → +150`)** + **500-yr Unmaking (`YEAR +150 → +650`)** via `11.3 ZW` Mercury Forge (`13.0%` rock) + wider `5,000 → 28,000 km` Sandbag Ring (`24.5×` Mars area, `6.94 ZW` @ `2,251 K`, `T_Mars = 2,358 K`).
+    - **Mars Reborn by `YEAR +1,100`** (`3,940 km`, `0.420 g`, `1.200 AU`, `45%` ocean, 750 yr earlier); **Shepherd Titan `YEAR +750 → +2,550`**.
+    - Updated `physics/`, `canon/`, `stories/`, `plans/`, all 5 episode `script.md` + `timeline.py` + 17 affected VO MP3s (old MP3s archived in `audio/archive/`), and re-assembled Parts 0–4.
 
 ---
 
@@ -65,16 +73,16 @@
 
 | Part | Folder | Latest render (`out/`) | Length | Visuals |
 | :-: | :--- | :--- | :-: | :--- |
-| 0 | `00-ai-and-the-cost-collapse` | `…-20261225-114138.mp4` | 124.4s | ✅ **8/8 Flow clips** |
-| 1 | `01-venus-shade-and-snow` | `…-20261225-130127.mp4` | 137.2s | ✅ **8/8 Flow clips** (`vs_01`–`vs_08`) |
-| 2 | `02-mercury-the-double-engine` | `…-20261225-115029.mp4` | 140.4s | Stills only (`me_07` regenerated) |
-| 3 | `03-vesta-and-the-sandbag-ring` | `…-20261225-115137.mp4` | ~2:20 | Stills only (`vr_04` regenerated) |
-| 4 | `04-cooling-mars-and-shepherd-titan` | `…-20261225-124553.mp4` | 151.0s | 1/8 local H3 clip (`cm_05_h3.mp4`, pilot); rest stills |
+| 0 | `00-ai-and-the-cost-collapse` | `…-20261225-155029.mp4` | 127.2s | ✅ **8/8 Flow clips** *(compressed timeline VO/HUD)* |
+| 1 | `01-venus-shade-and-snow` | `…-20261225-155101.mp4` | 139.4s | ✅ **8/8 Flow clips** *(compressed timeline VO/HUD)* |
+| 2 | `02-mercury-the-double-engine` | `…-20261225-155134.mp4` | 139.7s | Stills only *(compressed timeline VO/HUD)* |
+| 3 | `03-vesta-and-the-sandbag-ring` | `…-20261225-155207.mp4` | 155.5s | Stills only *(compressed timeline VO/HUD)* |
+| 4 | `04-cooling-mars-and-shepherd-titan` | `…-20261225-155246.mp4` | 151.7s | 1/8 local H3 clip (`cm_05_h3.mp4`); exact-scale `cm_08` v5; rest stills |
 
 - Older renders are in each `out/archive/`; replaced keyframes are in `frames/archive/`
-- **Keyframes checked (12:20 PT):** `me_07`, `vr_04`, `cm_05` approved as-is
-  - `cm_08` v2 showed literal Earth continents on "Venus" — prompt rewritten (seed `1941`), regenerated; v3 shows cloudy Venus + copper Mercury, Earth + Moon, partly greened Mars. v2 archived in `frames/archive/`
-  - Part 4 re-assembled with the new `cm_08`
+- **Keyframes checked (12:20–14:44 PT):** `me_07`, `vr_04`, `cm_05` approved as-is
+  - `cm_08` v5 composited at exact physical scale (`Earth 388 px = 100%`, `Venus 368 px = 95%` with alien continents + copper Mercury `1.31×` Moon, rebuilt `Mars 240 px = 61.8%` with blue ocean + green coasts + red highlands); earlier versions archived in `frames/archive/`
+  - Part 4 re-assembled with the new `cm_08` (`…-20261225-144406.mp4`)
 - Part 3 is reused in Track #1 Ep 1.1 *"Shattering Vesta"*; Part 4 in Ep 1.2 *"The Churn"*
 
 ---
@@ -107,16 +115,18 @@
 ## 6. Uncommitted Changes
 
 - **Modified:**
+  - `physics/mercury_rock_mars.py`, `physics/orbital_sandbag_ring.py` (500-yr delivery, `11.3 ZW` Forge, `5,000 → 28,000 km` Sandbag Ring)
+  - `canon/decisions.md`, `canon/glossary.md`
+  - `stories/character-and-action-bible.md`, `stories/series-outline.md`
+  - `plans/terraforming-the-universe.md`, `plans/reddit-mars-venus-post.md`
+  - `videos/01-solar-system/00–04`: `script.md`, `timeline.py`, 17 regenerated `audio/vo_*.mp3` clips (superseded MP3s archived in `audio/archive/`)
+  - `videos/01-solar-system/04-cooling-mars-and-shepherd-titan/frames/cm_08.png` (v5 exact-scale composite)
   - `handoff.md`
-  - `videos/01-solar-system/04-cooling-mars-and-shepherd-titan/timeline.py` (rewritten `cm_08` prompt, seed `1941`)
-  - `videos/01-solar-system/04-cooling-mars-and-shepherd-titan/frames/cm_08.png` (v3)
-- **Ignored by git (local media updated):**
-  - Part 1 `clips/vs_05_flow.mp4`–`vs_08_flow.mp4` & `out/01-venus-shade-and-snow-20261225-130127.mp4`
-  - Part 4 `clips/cm_05_h3.mp4` & `out/04-cooling-mars-and-shepherd-titan-20261225-124553.mp4`
+- **Ignored by git (local renders updated):** Parts 0–4 timestamped MP4s (`…-20261225-155029.mp4` through `…-155246.mp4`; older renders archived in `out/archive/`).
 
 **Suggested commit message** (owner must ask first):
 ```
-Part 4 cm_08 keyframe refresh and handoff update (Part 1 8/8 Flow, H3 pilot)
+Compress Arc I timeline with early fusion (Venus +450, Mars +1,100) and fix cm_08 planet scale
 ```
 
 ---

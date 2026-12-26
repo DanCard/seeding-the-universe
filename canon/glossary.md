@@ -7,16 +7,16 @@ Shared names across all four Cosmic Ladder arcs. Add terms here only when they b
 - **The Glass Archipelagos (Fused-Sand Islands):** `1.17–2.08 million km²` of new Atlantic continental-shelf islands built from excavated Sahara sand (`10%` melted/sintered fused-silica seawalls and bedrock foundation piers + `90%` compacted core), hosting lush coastal ecosystems and towering vertical super-cities.
 
 ## Arc I — Home System (*The Long Garden*)
-- **The Forge:** Mercury, industrialized. Its `5.54 × 10²¹ W` solar power swarm powers `120 km` mass drivers firing `~13%` of Mercury's rock retrograde toward Mars—moving Mercury out to Venus while braking Mars inward—and later helps fuel the Star Rail.
-- **The Unmaking:** Dismantling the rock of Io, Europa, Ganymede, and Callisto (`Years +400–1,400`) to grow Mars to `3,938 km` (`0.420 g`) while conserving `100%` of Jovian ice.
-- **The Stream:** Moon rock and Mercury iron-rock streams converging on Mars's Sandbag Ring.
-- **The Ring (the Sandbag Ring):** Passive `~2.1 × 10²⁰ kg`, blazing `2,258 K` Saturn-like belt of orbiting crushed rock and molten droplets (`5,000–20,000 km` around Mars), seeded in Phase 0 by shattering dry **4 Vesta** inside Mars's `8,637 km` Roche limit. Catches `22–45 km/s` streams with zero splash erosion, radiates `3.47 × 10²¹ W` to deep space, moves Mars to `1.200 AU`, and drains cooled gravel onto Mars at `≤3.5 km/s`.
-- **Dry Churn & Terrace:** Post-delivery `~50–100 yr` active crust-cooling campaign (`~76 TW`) turning over the top `1 km` of dry Mars basalt to radiate heat to vacuum while sculpting Mars's continents and ocean basins.
+- **The Forge:** Mercury, industrialized. Its `11.3 ZW` (`1.13 × 10²² W`) solar power swarm powers `120 km` mass drivers firing `13.0%` of Mercury's rock retrograde toward Mars over `500 yr`—moving Mercury out to Venus while braking Mars inward—and later helps fuel the Star Rail.
+- **The Unmaking:** Fusion-assisted dismantling of Io, Europa, Ganymede, and Callisto (`YEAR +150–650`, `500 yr`) plus `13.0%` of Mercury to grow Mars to `3,940 km` (`0.420 g`) while conserving `100%` of Jovian ice.
+- **The Stream:** Moon rock and Mercury iron-rock streams (`20 billion t/s`) converging on Mars's Sandbag Ring.
+- **The Ring (the Sandbag Ring):** Passive `~2.1 × 10²⁰ kg`, blazing `2,251 K` Saturn-like belt of orbiting crushed rock and molten droplets (`5,000–28,000 km` around Mars, `24.5×` Mars area), seeded in Phase 0 (`YEAR +100–150`) by shattering dry **4 Vesta** inside Mars's `8,637 km` Roche limit. Catches `22–45 km/s` streams with zero splash erosion, radiates `6.94 ZW` (`6.94 × 10²¹ W`) to deep space, moves Mars to `1.200 AU`, and drains cooled gravel onto Mars at `≤3.5 km/s`.
+- **Dry Churn & Terrace:** Post-delivery `~65 yr` fusion-powered active crust-cooling campaign (`~76 TW`) turning over the top `1 km` of dry Mars basalt to radiate heat to vacuum while sculpting Mars's continents and ocean basins.
 - **The Lane:** Stream of frozen CO₂ and nitrogen slugs from Venus to Mars.
-- **The Snowbank & The Filling:** Mars's orbital ice reserve (`2.1 × 10²⁰ kg`) lowered as global rain (`~Years 1,835–1,900`) once Mars's `1 km+` crust seals.
-- **The Shade:** Venus's permanent L1 mirror swarm (`47% → 27%` blocking), maintained with Mercury's metal.
-- **The Wedding (`~Year 1,500`):** Venus captures copper-tinted Mercury as its eclipse-casting moon.
-- **Titan, the Great Shepherd (`~Years 1,600–3,400`):** Saturn's moon looping past Venus every `~8 yr` to ease Venus + Mercury out to `0.85 AU`, raising **The Shepherd Tides**.
+- **The Snowbank & The Filling:** Mars's orbital ice reserve (`2.1 × 10²⁰ kg`) lowered as global rain (`YEAR +1,050–1,100`) once Mars's `1 km+` crust seals.
+- **The Shade:** Venus's permanent L1 mirror swarm (`47% → 27%` blocking), maintained with Mercury's metal (Venus oceans ready by `YEAR +450`).
+- **The Wedding (`YEAR +700`):** Venus captures copper-tinted Mercury (`87.0%` mass, `2,264 km` radius, `0.86°` eclipses) as its eclipse-casting moon.
+- **Titan, the Great Shepherd (`YEAR +750–2,550`):** Saturn's moon looping past Venus every `~8 yr` to ease Venus + Mercury out to `0.85 AU`, raising **The Shepherd Tides**.
 - **Dippers:** Fusion scoop craft skimming `H₂`, `D`, and `³He` from Jupiter's clouds for both Mars/Venus oceans and Star Rail starships.
 
 ## Arc II — Nearby Stars (*The Star Rail*)

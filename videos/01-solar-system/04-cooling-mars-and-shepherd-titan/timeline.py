@@ -16,7 +16,7 @@ SCORE_DURATION = 180.0
 #   VELA (Red-Hair Orbital Heroine) · SOLA (Yellow-Hair Biosphere Heroine) · RYAN (Modern British Flight Director)
 DIALOGUE = [
     ("vo_01_magma.mp3", [
-        ("ARTHUR", "By year fourteen hundred, Mars sits at one point two zero AU, enlarged to zero point four two g — yet its entire surface glows as a two-thousand-ninety-two-Kelvin ocean of molten basalt. How do you cool a magma world in centuries instead of millennia?", 0.0),
+        ("ARTHUR", "By year six fifty, Mars sits at one point two zero AU, enlarged to zero point four two g — yet its entire surface glows as a two-thousand-three-hundred-fifty-eight-Kelvin ocean of molten basalt. How do you cool a magma world in centuries instead of millennia?", 0.0),
     ]),
     ("vo_02_steam.mp3", [
         ("NOVA", "Rule number one: keep Mars one hundred percent dry until the mantle freezes solid. Drop water onto exposed lava and you trigger an opaque two-hundred-eighty-watt-per-square-meter steam greenhouse — trapping planetary heat for one point four million years.", 0.0),
@@ -25,13 +25,13 @@ DIALOGUE = [
         ("RYAN", "Kept bone-dry under vacuum, bare glowing lava obeys the fourth power of temperature — blasting over two hundred eighty-seven kilowatts per square meter straight into space and freezing Mars's entire mantle solid in just three hundred thirty-five years.", 0.0),
     ]),
     ("vo_04_churn.mp3", [
-        ("VIKTOR", "Waiting passively for solid basalt conduction to cool a one kilometer ocean floor would take nearly six thousand years. Instead, autonomous high temperature excavators trench, crush, and overturn the top kilometer of dry rock — using just seventy six terawatts to cool Mars in under a century while sculpting continents and sea basins.", 0.0),
+        ("VIKTOR", "Waiting passively for solid basalt conduction to cool a one kilometer ocean floor would take nearly six thousand years. Instead, fusion powered autonomous excavators trench, crush, and overturn the top kilometer of dry rock — using just seventy six terawatts to cool Mars in sixty five years while sculpting continents and sea basins.", 0.0),
     ]),
     ("vo_05_filling.mp3", [
         ("VELA", "Once a one-kilometer cool crust seals the interior, Mars lowers its orbital Snowbank — two hundred ten quintillion kilograms of water crafted from Venus's carbon dioxide and Jupiter's hydrogen — filling forty-five percent of Mars with deep blue seas.", 0.0),
     ]),
     ("vo_06_mars.mp3", [
-        ("SOLA", "Year eighteen fifty: Mars stands reborn — point four two g gravity, one point two zero AU warm sunlight, breathable air, and terraced green coastlines stretching along forty-five-percent global oceans.", 0.0),
+        ("SOLA", "Year eleven hundred: Mars stands reborn — point four two g gravity, one point two zero AU warm sunlight, breathable air, and terraced green coastlines stretching along forty-five-percent global oceans.", 0.0),
     ]),
     ("vo_07_titan.mp3", [
         ("ARTHUR", "Meanwhile, an optional masterstroke unfolds at Venus. Saturn's giant moon Titan loops between Jupiter and Venus every eight years, swinging past at twenty Venus radii to tug Venus and Mercury gently outward to zero point eight five AU — cutting Venus's shade from forty-seven down to twenty-seven percent.", 0.0),
@@ -74,8 +74,8 @@ KEYFRAME_PROMPTS = {
         "Epic photorealistic 70mm IMAX deep-space wide shot of The Great Shepherd: golden-orange atmospheric moon Titan gliding majestically past sunlit ocean-blue terraformed Venus and its copper-tinted moon Mercury along a wide gravity-tug flyby trajectory against pitch-black starry space. Monumental orbital mechanics VFX, 16:9 widescreen, zero text.",
     ),
     "cm_08": (
-        1941,
-        "Awe-inspiring photorealistic 70mm IMAX cosmic deep-space panorama of three clearly different living planets in a row across pitch-black starry space. LEFT: Venus, a large pale cream-white cloud-wrapped ocean world with thick bright swirling clouds, narrow teal seas and a few long olive-green archipelago islands, NO Earth continents, with a small copper-orange cratered moon (Mercury) beside it. CENTER: Earth with its grey Moon, the African continent visible. RIGHT: a noticeably smaller Mars, rust-ochre highlands and deserts patched with green valleys, a long blue sea filling the giant Valles Marineris canyon and a round blue northern ocean, thin white clouds — still clearly reddish Mars, not Earth. Two bright golden twin stars of Alpha Centauri tiny in the upper right distance. 16:9 widescreen, zero text.",
+        1944,
+        "Awe-inspiring photorealistic 70mm IMAX deep-space scale comparison panorama of three living ocean worlds lined up straight across pitch-black starry space at the exact same distance from the camera, NO perspective distortion. CENTER (largest planet): Earth, rich blue oceans, green and tan continents, swirling white clouds, with its small grey Moon beside it. LEFT (slightly smaller than Earth, 95 percent of Earth's diameter, NEVER larger than Earth): terraformed Venus, shimmering turquoise-blue oceans, olive-emerald island continents and gentle swirling white cloud bands, with its small copper-orange cratered moon Mercury beside it. RIGHT (noticeably smaller than both Earth and Venus, 60 percent of Earth's diameter): terraformed Mars, deep blue northern ocean and canyon seas covering half the globe, emerald-green coasts and valleys beside rust-ochre highlands, thin white clouds. Tiny bright golden twin stars of Alpha Centauri shining in the upper right distance. Crisp astronomical scale, 16:9 widescreen, zero text.",
     ),
 }
 
@@ -83,16 +83,16 @@ TIMELINE = [
     Shot(
         "card", 3.5,
         lines=("BEATING THE 6,000-YEAR", "COOL-DOWN & TITAN'S TIDES"),
-        subtitle="SEEDING THE UNIVERSE  ·  PART 4: REBORN WORLDS  ·  YEAR +1,400 -> +3,400",
+        subtitle="SEEDING THE UNIVERSE  ·  PART 4: REBORN WORLDS  ·  YEAR +650 -> +2,550",
         fade_in=0.5, fade_out=0.4,
         label="1. Cold Open Title Card",
     ),
     Shot(
         "visual", 8.0,
         clip_name="cm_01", still_name="cm_01.png", vo_name="vo_01_magma.mp3",
-        banner_title="THE MAGMA PROBLEM  ·  YEAR +1,400",
-        banner_sub="ENLARGED MARS GLOWS AT 2,092 K UNDER VACUUM",
-        hud_lines=("MARS RADIUS: 3,938 KM · 0.420 G", "ORBIT LOCKED AT 1.200 AU"),
+        banner_title="THE MAGMA PROBLEM  ·  YEAR +650",
+        banner_sub="ENLARGED MARS GLOWS AT 2,358 K UNDER VACUUM",
+        hud_lines=("MARS RADIUS: 3,940 KM · 0.420 G", "ORBIT LOCKED AT 1.200 AU"),
         hud_color="0xFFB347",
         ken_burns="zoom_in",
         label="2. The Magma Problem (ARTHUR)",
@@ -121,8 +121,8 @@ TIMELINE = [
         "visual", 8.0,
         clip_name="cm_04", still_name="cm_04.png", vo_name="vo_04_churn.mp3",
         banner_title="PHASE B: DRY CHURN & TERRACE  ·  ~76 TW",
-        banner_sub="MECHANICALLY TURN OVER TOP 1 KM OF DRY BASALT",
-        hud_lines=("TOP 1 KM HEAT: ONLY 7.0 x 10^26 J", "COOLS IN 50-100 YR (NOT 5,950 YR)"),
+        banner_sub="FUSION EXCAVATORS TURN OVER TOP 1 KM OF BASALT",
+        hud_lines=("TOP 1 KM HEAT: ONLY 7.0 x 10^26 J", "COOLS IN ~65 YR (NOT 5,950 YR)"),
         hud_color="0xFFB347",
         ken_burns="pan_left",
         label="5. Active Dry Churn & Terrace (VIKTOR)",
@@ -130,7 +130,7 @@ TIMELINE = [
     Shot(
         "visual", 8.0,
         clip_name="cm_05", still_name="cm_05.png", vo_name="vo_05_filling.mp3",
-        banner_title="PHASE C: THE FILLING  ·  YEAR +1,835 -> +1,900",
+        banner_title="PHASE C: THE FILLING  ·  YEAR +1,050 -> +1,100",
         banner_sub="LOWERING MARS'S ORBITAL SNOWBANK",
         hud_lines=("WATER DELIVERED: 2.1 x 10^20 KG", "SEALED 1-KM COOL CRUST BELOW"),
         hud_color="0x5CE1E6",
@@ -140,9 +140,9 @@ TIMELINE = [
     Shot(
         "visual", 8.0,
         clip_name="cm_06", still_name="cm_06.png", vo_name="vo_06_mars.mp3",
-        banner_title="MARS REBORN  ·  YEAR +1,850",
+        banner_title="MARS REBORN  ·  YEAR +1,100",
         banner_sub="TERRACED CONTINENTS & 45% GLOBAL OCEANS",
-        hud_lines=("3,938 KM · 0.420 G · 1.200 AU", "BREATHABLE AIR · LIVING BIOSPHERE"),
+        hud_lines=("3,940 KM · 0.420 G · 1.200 AU", "BREATHABLE AIR · LIVING BIOSPHERE"),
         hud_color="0x57E389",
         ken_burns="pan_right",
         label="7. Mars Reborn (SOLA)",
@@ -150,7 +150,7 @@ TIMELINE = [
     Shot(
         "visual", 8.0,
         clip_name="cm_07", still_name="cm_07.png", vo_name="vo_07_titan.mp3",
-        banner_title="THE GREAT SHEPHERD  ·  YEAR +1,600 -> +3,400",
+        banner_title="THE GREAT SHEPHERD  ·  YEAR +750 -> +2,550",
         banner_sub="TITAN LOOPS BETWEEN JUPITER & VENUS EVERY 8 YR",
         hud_lines=("20 R_VENUS PASSES -> 0.85 AU", "VENUS SHADE SHRINKS: 47% -> 27%"),
         hud_color="0xFFB347",

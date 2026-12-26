@@ -28,7 +28,7 @@ DIALOGUE = [
         ("VELA", "Venus cannot keep all that carbon. Autonomous ice-crawlers carve colossal blocks of frozen carbon dioxide and fire half across the Solar System along The Lane — delivering the atmosphere Mars desperately needs.", 0.0),
     ]),
     ("vo_05_hydrogen.mp3", [
-        ("VIKTOR", "To turn the remaining carbon dioxide into oceans, you need hydrogen. No giant fleet of tanker ships is required: railguns fire unpowered solid hydrogen capsules inward from Jupiter, caught cleanly by Venus's orbiting skyhooks.", 0.0),
+        ("VIKTOR", "To turn the remaining carbon dioxide into oceans, you need hydrogen. No giant fleet of tanker ships is required: fusion powered Jupiter Dippers and railguns fire unpowered solid hydrogen capsules inward, caught cleanly by Venus's orbiting skyhooks.", 0.0),
     ]),
     ("vo_06_bosch.mp3", [
         ("NOVA", "React remaining carbon dioxide with hydrogen via the Bosch process: pure carbon falls as dark graphite, while water floods the air. Reaction heat briefly flashes the seas into a thirty-seven-bar steam sky that radiates away in a century.", 0.0),
@@ -37,7 +37,7 @@ DIALOGUE = [
         ("SOLA", "Then the steam sky breaks. With the permanent L1 shade dialed back to forty-seven percent blocking, a planetary monsoon fills four hundred nine meters of warm copper-amber seas across Venus's ancient basalt basins.", 0.0),
     ]),
     ("vo_08_moon.mp3", [
-        ("ARTHUR", "And rising above those newborn waves is an impossible sight: Mercury itself, orbiting at three hundred thousand kilometers, spanning point eight seven degrees to cast total solar eclipses across Venus. Next: how Mercury moved itself.", 0.0),
+        ("ARTHUR", "And by year seven hundred, rising above those living waves is an impossible sight: Mercury itself, orbiting at three hundred thousand kilometers, spanning point eight six degrees to cast total solar eclipses across Venus. Next: how Mercury moved itself.", 0.0),
     ]),
     ("vo_09_end.mp3", [
         ("NOVA", "Ninety-two bars of hell — turned into four hundred meters of living ocean.", 0.0),
@@ -83,7 +83,7 @@ TIMELINE = [
     Shot(
         "card", 3.5,
         lines=("FREEZING HELL &", "BUILDING VENUS'S SEAS"),
-        subtitle="SEEDING THE UNIVERSE  ·  PART 1: THE VENUS SHADE  ·  YEAR +100 -> +1,550",
+        subtitle="SEEDING THE UNIVERSE  ·  PART 1: THE VENUS SHADE  ·  YEAR +100 -> +700",
         fade_in=0.5, fade_out=0.4,
         label="1. Cold Open Title Card",
     ),
@@ -100,7 +100,7 @@ TIMELINE = [
     Shot(
         "visual", 8.0,
         clip_name="vs_02", still_name="vs_02.png", vo_name="vo_02_shade.mp3",
-        banner_title="THE PERMANENT L1 SHADE  ·  YEAR +120",
+        banner_title="THE PERMANENT L1 SHADE  ·  YEAR +100",
         banner_sub="MERCURY-BUILT HEXAGONAL MIRROR SHIELD AT L1",
         hud_lines=("FREEZE MODE: 100% SUN BLOCK", "PERMANENT OCEAN MODE: 47% BLOCK"),
         hud_color="0x5CE1E6",
@@ -110,7 +110,7 @@ TIMELINE = [
     Shot(
         "visual", 8.0,
         clip_name="vs_03", still_name="vs_03.png", vo_name="vo_03_freeze.mp3",
-        banner_title="THE GREAT FREEZE  ·  YEAR +150 -> +350",
+        banner_title="THE GREAT FREEZE  ·  YEAR +100 -> +300",
         banner_sub="92 BAR CO2 COLLAPSES INTO DRY-ICE SNOW",
         hud_lines=("SNOWFALL DEPTH: ~700 METERS", "SURFACE TEMP DROPS BELOW -80 C"),
         hud_color="0x5CE1E6",
@@ -120,7 +120,7 @@ TIMELINE = [
     Shot(
         "visual", 8.0,
         clip_name="vs_04", still_name="vs_04.png", vo_name="vo_04_split.mp3",
-        banner_title="THE 50/50 SPLIT  ·  THE LANE  ·  YEAR +380",
+        banner_title="THE 50/50 SPLIT  ·  THE LANE  ·  YEAR +300",
         banner_sub="HALF OF VENUS'S FROZEN CO2 LAUNCHED TO MARS",
         hud_lines=("EXPORT TO MARS: ~2.4 x 10^20 KG", "RETAINED FOR VENUS SEAS: 50%"),
         hud_color="0x57E389",
@@ -130,9 +130,9 @@ TIMELINE = [
     Shot(
         "visual", 8.0,
         clip_name="vs_05", still_name="vs_05.png", vo_name="vo_05_hydrogen.mp3",
-        banner_title="THE HYDROGEN PIPELINE  ·  YEAR +1,380",
-        banner_sub="JUPITER H2 CAPSULES CAUGHT BY ORBITAL SKYHOOKS",
-        hud_lines=("FLEET SHIP COUNT: ZERO", "UNPOWERED SOLID-H2 CAPSULES"),
+        banner_title="THE HYDROGEN PIPELINE  ·  YEAR +300 -> +350",
+        banner_sub="FUSION-POWERED JUPITER DIPPERS -> ORBITAL SKYHOOKS",
+        hud_lines=("FLEET TANKER COUNT: ZERO", "FUSION DIPPERS + H2 CAPSULES"),
         hud_color="0x5CE1E6",
         ken_burns="zoom_in",
         label="6. Orbital Skyhook Hydrogen Capture (VIKTOR)",
@@ -140,7 +140,7 @@ TIMELINE = [
     Shot(
         "visual", 8.0,
         clip_name="vs_06", still_name="vs_06.png", vo_name="vo_06_bosch.mp3",
-        banner_title="THE BOSCH MONSOON  ·  YEAR +1,400 -> +1,450",
+        banner_title="THE BOSCH MONSOON  ·  YEAR +350 -> +450",
         banner_sub="CO2 + 2H2 -> SOLID GRAPHITE + STEAM SKY",
         hud_lines=("TRANSIENT STEAM SKY: ~37 BAR", "RADIATES AT 280 W/M2 (~100 YR)"),
         hud_color="0xFFB347",
@@ -150,7 +150,7 @@ TIMELINE = [
     Shot(
         "visual", 8.0,
         clip_name="vs_07", still_name="vs_07.png", vo_name="vo_07_oceans.mp3",
-        banner_title="FIRST OCEANS OF VENUS  ·  YEAR +1,550",
+        banner_title="FIRST OCEANS OF VENUS  ·  YEAR +450",
         banner_sub="WARM COPPER-AMBER SEAS UNDER 47% SHADE",
         hud_lines=("OCEAN DEPTH: 409 M GLOBAL EQUIV.", "GRAVITY: 0.90 G · AIR BREATHABLE"),
         hud_color="0x57E389",
@@ -160,9 +160,9 @@ TIMELINE = [
     Shot(
         "visual", 8.0,
         clip_name="vs_08", still_name="vs_08.png", vo_name="vo_08_moon.mp3",
-        banner_title="THE NEW MOON  ·  YEAR +1,500",
+        banner_title="THE NEW MOON  ·  YEAR +700",
         banner_sub="MERCURY AT 300,000 KM CASTS TOTAL ECLIPSES",
-        hud_lines=("MERCURY WIDTH: 0.87 DEG vs 0.74 SUN", "NEXT: MOVING MERCURY WITH ROCK"),
+        hud_lines=("MERCURY WIDTH: 0.86 DEG vs 0.74 SUN", "NEXT: MOVING MERCURY WITH ROCK"),
         hud_color="0xFFB347",
         ken_burns="zoom_in",
         label="9. Mercury Total Solar Eclipse (ARTHUR)",

@@ -43,11 +43,11 @@ A_MARS_AVG = 4 * math.pi * R_MARS_AVG ** 2
 
 V_ARR_JUP = 22.1e3          # m/s (q = 0.64 AU)
 V_ARR_MERC = 45.0e3         # m/s (retrograde head-on)
-T_DELIV = 1000.0 * YEAR
-MDOT_TOT = M_ADDED / T_DELIV  # ~1.00e13 kg/s (10 billion t/s)
+T_DELIV = 500.0 * YEAR        # Compressed fusion-assisted delivery (Years +150 -> +650)
+MDOT_TOT = M_ADDED / T_DELIV  # ~2.00e13 kg/s (20 billion t/s)
 
 E_TOT = 0.5 * M_JUP_ROCK * V_ARR_JUP ** 2 + 0.5 * M_MERC_ROCK * V_ARR_MERC ** 2
-P_TOT = E_TOT / T_DELIV     # ~3.47e21 W
+P_TOT = E_TOT / T_DELIV     # ~6.94e21 W
 
 # Total braking impulse needed to move Mars 1.524 -> 1.200 AU
 DV_MARS_ORBIT = math.sqrt(MU_SUN / (1.200 * AU)) - math.sqrt(MU_SUN / (1.524 * AU))
@@ -59,7 +59,7 @@ def hr(title):
 
 
 hr("1. Momentum Coupling: Can Mars's Gravity Hold the Ring Against 7.8e16 N?")
-print(f"Total incoming rock rate: {MDOT_TOT/1e12:.2f} billion t/s over 1,000 yr ({M_ADDED:.2e} kg)")
+print(f"Total incoming rock rate: {MDOT_TOT/1e12:.2f} billion t/s over {T_DELIV/YEAR:.0f} yr ({M_ADDED:.2e} kg)")
 print(f"Total kinetic power to dissipate in orbit: {P_TOT:.2e} W")
 print(f"Steady braking force moving Mars 1.524 -> 1.20 AU: F_brake = {F_BRAKE:.2e} N")
 print(f"  (Check: Mars Hill sphere radius at 1.20 AU = {1.20*AU*(M_MARS_AVG/(3*1.9885e30))**(1/3)/1e3:,.0f} km)")
@@ -91,14 +91,13 @@ for r_km in (9000, 15000):
           f"-> steady torque balances mass drain onto Mars!")
 
 hr("2. CRITICAL THERMAL ESCAPE CHECK (SiO Vapor Jeans Parameter vs. Radius)")
-print("A glowing sandbag ring radiates P_tot = 3.47e21 W from both faces (2 * pi * (r2^2 - r1^2)).")
+print(f"A glowing sandbag ring radiates P_tot = {P_TOT/1e21:.2f} ZW from both faces (2 * pi * (r2^2 - r1^2)).")
 print("Check if SiO rock vapor (44 amu) stays gravitationally bound (Jeans lambda = (v_esc/v_mp)^2 > 10)!")
 print(f"\n{'Ring Span (km)':>18} {'Area/Mars':>10} {'T_ring':>8} {'v_esc(r_mid)':>13} {'v_mp(SiO)':>10} {'Jeans lam':>10} {'Verdict':>18}")
 for r1_km, r2_km in [
-    (4500, 10000),
-    (4500, 15000),
     (5000, 20000),
     (5000, 25000),
+    (5000, 28000),
     (5000, 35000),
     (5000, 50000),
 ]:
@@ -122,10 +121,10 @@ print("  Even better: inside 4,500-15,000 km, silicate droplets condense fast; o
 print("  slightly cooler (~1,800-2,000 K) so solid/liquid gravel never boils away!")
 
 hr("3. Ballistic Stopping Power & Fireball Thermal Quench (Why Shoot Gravel/Sand!)")
-# For a ring of mass M_ring spread over annulus 5,000 - 20,000 km (one-sided area pi*(r2^2-r1^2)):
-r1, r2 = 5000e3, 20000e3
+# For a ring of mass M_ring spread over annulus 5,000 - 28,000 km (compressed 500-yr delivery sweet spot):
+r1, r2 = 5000e3, 28000e3
 a_disk = math.pi * (r2 ** 2 - r1 ** 2)
-print(f"Sweet-spot Sandbag Ring (5,000 -> 20,000 km): disk area = {a_disk:.2e} m^2")
+print(f"Sweet-spot Sandbag Ring (5,000 -> 28,000 km): disk area = {a_disk:.2e} m^2")
 for m_ring in (1e19, 5e19, 1e20, 5e20):
     sigma_col = m_ring / a_disk   # kg/m^2 through ring thickness
     # If incoming projectile crosses the ring obliquely at grazing angle alpha (say 10 deg -> 5.8x path!),
@@ -177,14 +176,15 @@ p_mars_settle = e_settle / T_DELIV
 p_mars_tot = p_mars_rad + p_mars_settle
 t_mars_under = (p_mars_tot / A_MARS_AVG / SIGMA) ** 0.25
 
-print(f"Exact ring->Mars view factor (5,000-20,000 km): {vf_exact*100:.1f}% of ring glow hits Mars")
+print(f"Exact ring->Mars view factor (5,000-28,000 km): {vf_exact*100:.2f}% of ring glow hits Mars")
 print(f"  Radiative heating from glowing ring:  {p_mars_rad:.2e} W")
 print(f"  Gentle gravel settling from inner r1: {p_mars_settle:.2e} W (v_imp <= 3.5 km/s -> ZERO impact erosion!)")
-print(f"  Total heat load on Mars during 1kyr:  {p_mars_tot:.2e} W -> T_Mars = {t_mars_under:,.0f} K (dry magma ocean)")
+print(f"  Total heat load on Mars during 500yr: {p_mars_tot:.2e} W -> T_Mars = {t_mars_under:,.0f} K (dry magma ocean)")
 print("  Post-delivery cool-down (now that we know active dry cooling beats the 6,000-yr lid!):")
-print("    Bare magma T^4 mantle freeze: ~335 yr")
-print("    Active Dry 'Churn & Terrace' top 1 km crust (~76 TW): ~50-100 yr")
-print("    -> Mars opens to oceans & settlers in ~Year 1,800-1,850 (only ~350 yr later than precision Ring!)")
+print("    Bare magma T^4 mantle freeze: ~335 yr (Years +650 -> +985)")
+print("    Active Dry 'Churn & Terrace' top 1 km crust (~76 TW fusion-powered): ~65 yr (Years +985 -> +1,050)")
+print("    The Filling (Mars orbital Snowbank): ~50 yr (Years +1,050 -> +1,100)")
+print("    -> Mars opens to oceans & settlers by ~Year +1,100 (750 yr earlier than 1,000-yr delivery!)")
 print("    -> ZERO precision superconducting coilguns! ZERO space-elevator tethers! ZERO splash erosion!")
 print("    -> FULL 1.20 AU Mars orbit move & 0.420 g Big Mars preserved!")
 
@@ -229,9 +229,9 @@ print(f"  Hohmann Vesta (2.36 AU) -> Mars (1.52 AU): transit {t_hoh_v_yr:.2f} yr
 print(f"  dv_depart = {dv_dep_v/1e3:.2f} km/s, v_inf@Mars = {v_inf_mars_v/1e3:.2f} km/s, "
       f"dv_capture@8,000km = {dv_cap_v/1e3:.2f} km/s -> total dv = {dv_tot_v/1e3:.2f} km/s")
 print(f"  Self-driven @ v_e=20 km/s: burns {m_prop_v:.2e} kg ({m_prop_v/M_VESTA*100:.1f}%), "
-      f"energy = {e_vesta_md:.2e} J ({e_vesta_md/(50*YEAR):.2e} W over 50 yr = {e_vesta_md/(50*YEAR)/5.54e21*100:.2f}% of Mercury's Forge!)")
+      f"energy = {e_vesta_md:.2e} J ({e_vesta_md/(50*YEAR):.2e} W over 50 yr = {e_vesta_md/(50*YEAR)/11.3e21*100:.2f}% of Mercury's 11.3 ZW Forge!)")
 print(f"  Mars fluid Roche limit for Vesta: {d_roche_v/1e3:,.0f} km -> capturing at 8,000 km rips Vesta into a ring!")
 print(f"  Seeded dry Sandbag Ring mass: {m_vesta_ring:.2e} kg ({m_vesta_ring/MDOT_TOT/YEAR:.2f} yr of Stream mass)")
-print(f"  Ring column density (5,000-20,000 km): {sigma_v:,.0f} kg/m^2 perp | {sigma_v_graz:,.0f} kg/m^2 grazing (10 deg)")
-print(f"  Stopping power: boulders up to {max_d_v_perp:.0f} m perp / {max_d_v_graz:.0f} m grazing (stops intact 1-Mt 85m slugs!)")
+print(f"  Ring column density (5,000-28,000 km): {sigma_v:,.0f} kg/m^2 perp | {sigma_v_graz:,.0f} kg/m^2 grazing (10 deg)")
+print(f"  Stopping power: boulders up to {max_d_v_perp:.0f} m perp / {max_d_v_graz:.0f} m grazing (stops gravel & 50 m rock slugs!)")
 

@@ -11,7 +11,7 @@
 | Era / Arc | Window (`YEAR +N`) | Scope | Primary Milestones |
 | :--- | :--- | :--- | :--- |
 | **Arc 0: Earth Reborn** | `+0 → +150` | Earth's deserts & shelves | Great Sahara Sea (`1M km²`), Glass Archipelagos (`1.17–2.08M km²`), `0.00 m` sea-level balance, coastal megacities |
-| **Arc I: Home System** | `+10 → +3,400` | Mercury, Venus, Mars, Jovian/Saturnian moons | Mercury Forge (`5.54 ZW`), Venus Shade & Seas (`~1,550`), Wedding of Mercury (`~1,500`), Vesta Sandbag Ring & Mars Filling (`~1,850`), Titan Shepherd (`1,600–3,400`) |
+| **Arc I: Home System** | `+10 → +2,550` | Mercury, Venus, Mars, Jovian/Saturnian moons | Early Fusion + Mercury Forge (`11.3 ZW`), Venus Seas (`+450`), Wedding of Mercury (`+700`), Vesta Sandbag Ring & Mars Filling (`+1,100`), Titan Shepherd (`+750–2,550`) |
 | **Arc II: Nearby Stars** | `+0 → +5,000` | Local `4–100 ly` bubble | `650 AU` SGL Eye (`+25–60`), cryo-cold Jovian Rail, Wave 1 AI Seed Rockets, Centauri Rail & First Green Signal (`~1,480`), `0.70c–0.95c` human Spear Ships, Sirius B white-dwarf hub |
 | **Arc III: Galactic & Deep Time** | `+3,000 → +10¹²+` | Milky Way → Local Group → Deep Time | Daughter-AI Seeding Wave (`~3–11 Myr` across Milky Way), Andromeda sprint (`~3.2–5.1 Myr`), Red-Dwarf Gardens (`1–10 Tyr`), Starlifting & deep-time arks |
 
@@ -39,29 +39,29 @@
 
 ---
 
-### Arc I — Home System: *The Long Garden* (`YEAR +10 → +3,400`)
+### Arc I — Home System: *The Long Garden* (`YEAR +10 → +2,550`)
 *Backed by [physics/mercury_rock_mars.py](../physics/mercury_rock_mars.py), [physics/orbital_sandbag_ring.py](../physics/orbital_sandbag_ring.py), [physics/hot_mars.py](../physics/hot_mars.py), [physics/venus_fast.py](../physics/venus_fast.py).*
 
-1. **Industrialize Mercury & Shade Venus (`YEAR +10 → +400`):**
-   - Land robotic seed smelters on Mercury (`YEAR +25`), scaling to **`120 km`** equatorial mass drivers and a **`5.54 × 10²¹ W`** solar power swarm (**The Forge**).
-   - Deploy Venus's permanent **L1 Shade** (`47%` blocking, maintained with Mercury's metal) to freeze Venus's `92-bar` CO₂ sky into dry-ice snow.
-   - Launch **Jupiter Dippers** skimming `H₂`, `D`, and `³He` from Jupiter's clouds.
-2. **Phase 0 Ring Seed — Shatter Dry Vesta at Mars (`YEAR +350 → +400`):**
-   - Move bone-dry basalt-and-iron **4 Vesta** (`2.59 × 10²⁰ kg` at `2.36 AU`) into an `8,000 km` Mars orbit (`Δv = 4.01 km/s`, `1.35 yr` transit, `0.11%` of Mercury's Forge over `50 yr`).
-   - Inside Mars's `8,637 km` Roche limit, Mars's tides shatter **`2.12 × 10²⁰ kg`** into a ready-made **`5,000 → 20,000 km` Passive Orbital Sandbag Ring** (`12.1×` Mars area; `1.04 million kg/m²` `10°`-grazing column, stopping boulders up to `115 m` wide).
-3. **The Unmaking & Coupled Mercury-Mars Spiral (`YEAR +400 → +1,400`):**
-   - Fire **`4.20 × 10²² kg`** (`12.7%`) of Mercury's rock retrograde at `108.4 → 74.3 km/s` toward Mars, pushing Mercury outward (`0.387 → 0.723 AU`) while supplying `64–77%` of Mars's braking budget and saving `100%` of Jovian ice.
-   - Dismantle rock from Io, Europa, and ice-stripped Ganymede/Callisto (`2.74 × 10²³ kg` at relaxed `q = 0.64 AU`).
-   - Aim all `10 billion t/s` (`22.1–45.0 km/s`) tangentially into Mars's **Sandbag Ring**: radiates **`3.47 × 10²¹ W`** to deep space at **`2,258 K`** (below rock boiling, `SiO` bound), pulls Mars inward to **`1.200 AU`** (`7.77 × 10¹⁶ N` braking via `~62–66%` trailing / `34–38%` leading aim), and drains cooled gravel onto dry Mars at `≤3.5 km/s` (zero splash erosion).
-   - Ship half of Venus's frozen CO₂ via **The Lane** to Mars orbit to synthesize Mars's `2.1 × 10²⁰ kg` orbital **Snowbank**.
-4. **Venus Seas & The Wedding of Mercury (`YEAR +1,400 → +1,550`):**
-   - React Venus's remaining CO₂ with Jupiter `H₂` (`~1,400–1,450`) → century of steam → **`409 m`** global-equivalent copper-amber seas by `~1,550`.
-   - Capture copper-tinted **Mercury** (`87.3%` mass, `2,268 km` radius, `0.87°` vs. Sun's `0.74°` for total solar eclipses) as Venus's moon at `0.723 AU` (`~1,500`).
-5. **Mars Active Cool-Down & The Filling (`YEAR +1,400 → +1,900`):**
-   - Keep Mars **100% dry** after delivery (`T_Mars = 2,092 K` under the `2.6%` ring view factor): bare-magma `T⁴` freezes the entire mantle in **`~335 yr`** (`1,400–1,735`).
-   - Run **`~50–100 yr`** of active **Dry Churn & Terrace** (`~76 TW` turning over the top `1 km` basalt crust to radiate to vacuum while sculpting custom continents and ocean basins).
-   - Lower the **Snowbank** (`~1,835–1,900`) → finished Mars: **`3,938 km`**, **`0.420 g`**, **`1.200 AU`**, **`~45%` ocean**.
-6. **The Great Shepherd (`YEAR +1,600 → +3,400`):**
+1. **Early Fusion, Mercury Forge & Shade Venus (`YEAR +10 → +150`):**
+   - Crack compact **D–D / D–³He fusion** (`YEAR +30–50`), powering immediate outer-system **Jupiter Dippers** and Galilean moon dismantlers without waiting centuries for giant Jovian solar arrays.
+   - Land robotic seed smelters on Mercury (`YEAR +25`), scaling to **`120 km`** equatorial mass drivers and an **`11.3 ZW`** (`1.13 × 10²² W`) solar power swarm (**The Forge**).
+   - Deploy Venus's permanent **L1 Shade** (`47%` blocking, `YEAR +100`) to freeze Venus's `92-bar` CO₂ sky into dry-ice snow (`+100 → +300`).
+2. **Phase 0 Ring Seed — Shatter Dry Vesta at Mars (`YEAR +100 → +150`):**
+   - Move bone-dry basalt-and-iron **4 Vesta** (`2.59 × 10²⁰ kg` at `2.36 AU`) into an `8,000 km` Mars orbit (`Δv = 4.01 km/s`, `1.35 yr` transit, `0.05%` of Mercury's `11.3 ZW` Forge over `50 yr`).
+   - Inside Mars's `8,637 km` Roche limit, Mars's tides shatter **`2.12 × 10²⁰ kg`** into a wider **`5,000 → 28,000 km` Passive Orbital Sandbag Ring** (`24.5×` Mars area; `512,000 kg/m²` `10°`-grazing column, stopping boulders up to `57 m` wide).
+3. **Venus Fast-Track Seas (`YEAR +100 → +450`):**
+   - Ship half of Venus's frozen CO₂ via **The Lane** to Mars orbit (`2.1 × 10²⁰ kg` orbital **Snowbank**); react the remaining half with fusion-delivered Jupiter `H₂` (`+300 → +350`) → century of steam (`+350 → +450`) → **`409 m`** global-equivalent copper-amber seas by **`YEAR +450`**!
+4. **The Unmaking & Coupled Mercury-Mars Spiral (`YEAR +150 → +650`, 500 yr):**
+   - Fire **`4.29 × 10²² kg`** (`13.0%`) of Mercury's rock retrograde at `108.4 → 74.3 km/s` toward Mars, pushing Mercury outward (`0.387 → 0.723 AU`) while supplying `~70%` of Mars's braking budget and saving `100%` of Jovian ice.
+   - Fusion-powered dismantlers strip rock from Io, Europa, and ice-stripped Ganymede/Callisto (`2.74 × 10²³ kg` at relaxed `q = 0.65 AU`).
+   - Aim all `20 billion t/s` (`22.1–45.0 km/s`) tangentially into Mars's wider **Sandbag Ring**: radiates **`6.94 ZW`** (`6.94 × 10²¹ W`) to deep space at **`2,251 K`** (molten droplets, safely below rock boiling point), pulls Mars inward to **`1.200 AU`** (`1.55 × 10¹⁷ N` braking via `~62–66%` trailing / `34–38%` leading aim), and drains cooled gravel onto dry Mars at `≤3.5 km/s` (zero splash erosion).
+5. **The Wedding of Mercury (`YEAR +700`):**
+   - Capture copper-tinted **Mercury** (`87.0%` mass, `2,264 km` radius, `0.86°` vs. Sun's `0.74°` for total solar eclipses) as Venus's moon at `0.723 AU` above Venus's already-living seas — freeing Mercury's Forge `800 yr` earlier for Arc II!
+6. **Mars Active Cool-Down & The Filling (`YEAR +650 → +1,100`):**
+   - Keep Mars **100% dry** after delivery (`T_Mars = 2,358 K` under the `1.59%` ring view factor): bare-magma `T⁴` freezes the entire mantle in **`~335 yr`** (`+650 → +985`).
+   - Run **`~65 yr`** (`+985 → +1,050`) of fusion-powered active **Dry Churn & Terrace** (`~76 TW` turning over the top `1 km` basalt crust to radiate to vacuum while sculpting custom continents and ocean basins).
+   - Lower the **Snowbank** (`+1,050 → +1,100`) → finished Mars by **`YEAR +1,100`**: **`3,940 km`**, **`0.420 g`**, **`1.200 AU`**, **`~45%` ocean**.
+7. **The Great Shepherd (`YEAR +750 → +2,550`):**
    - Loop **Titan** between Jupiter and Venus every `~8 yr` (`20 R_Venus` passes) to ease Venus + Mercury to `0.85 AU`, shrinking shade load from `47% → 27%` and doubling proximity to Earth.
 
 ---
@@ -118,7 +118,7 @@
 | Competing Priorities | Peak Clash Window | **How It IS Handled (Compromise / Engineering)** | **How It Is NOT Handled (Unresolved Friction / Risk)** |
 | :--- | :--- | :--- | :--- |
 | **1. Earth Deserts (Arc 0) vs. Off-World Launch Budgets** | `YEAR +0 → +150` | • Arc 0 uses local Earth solar/fusion (`41–82 TW`, `<0.002%` of Mercury's Forge).<br>• Sahara excavation & sintering robots double as the R&D proving ground for Mercury/Mars autonomous swarms. | • **No clean political peace:** Earth-First voters resist paying for Mars/Jupiter while African coastal infrastructure and land-sovereignty disputes over flooding `1M km²` remain contentious. |
-| **2. Star Rail Fuel & Rails vs. Mars/Venus Buildout (Mercury Forge `5.54 ZW`)** | `YEAR +50 → +1,400` | • Standardized Mercury superconducting coil foundries supply *both* `120 km` Forge mass drivers and `1,000 km` Orbital Rails.<br>• Time-slicing Mercury's Forge allocates `~1.4–14.3` Forge-years to Wave 1–2 interstellar fuel, slipping Mars/Venus by a bounded `~85–182 yr`. | • **Zero-sum delay still hurts:** Every century diverted to Star Rail delays Mars's `1.20 AU` arrival and Venus's Wedding—fueling bitter **Gardeners vs. Starfarers** Assembly battles. |
+| **2. Star Rail Fuel & Rails vs. Mars/Venus Buildout (Mercury Forge `11.3 ZW`)** | `YEAR +50 → +700` | • Standardized Mercury superconducting coil foundries supply *both* `120 km` Forge mass drivers and `1,000 km` Orbital Rails.<br>• Time-slicing Mercury's Forge allocates `~0.7–7.2` Forge-years to Wave 1–2 interstellar fuel, slipping Mars/Venus by a bounded `~40–90 yr`. | • **Zero-sum delay still hurts:** Every decade diverted to Star Rail delays Mars's `1.20 AU` arrival and Venus's Wedding—fueling bitter **Gardeners vs. Starfarers** Assembly battles. |
 | **3. Star Rail Fusion Isotopes vs. Mars & Venus Oceans (Jupiter Dippers)** | `YEAR +200 → +1,500` | • **Clean chemical separation:** Shared Dippers skim trace `³He` and `D` for Star Rail drives and pipe `99.99%` leftover `H₂` straight to Venus's and Mars's water synthesis. | • **Fleet risk not eliminated:** Radiation-belt losses at `1.5 R_J` and Dipper ship-yard bottlenecks still pit urgent ocean schedules against relativistic fuel stockpiles. |
 | **4. Venus's Permanent L1 Shade vs. 10-Star Relativistic Network** | `YEAR +1,600 → +3,400` | • Venus's `300 PW` L1 Shade becomes a self-maintaining dual-use power & laser-relay station.<br>• **Titan** moves Venus to `0.85 AU` on free Jovian orbital energy, cutting shade blocking `47% → 27%`. | • **Permanent existential hostage:** Venus still boils in `~180 yr` if its shade is abandoned—no orbital move eliminates the shade, leaving Venus forever vulnerable to Starfarer defunding or sabotage (**The Hammer's Gambit**). |
 | **5. Young Finished Mars: Sol Solidarity vs. Deep-Galaxy Departure** | `YEAR +1,850 → +3,400` | • Low-gravity Mars (`0.420 g`) builds cheap orbital hardware for both Sol maintenance and Sirius B hubs. | • **Explicitly NOT resolved centrally:** Triggers **The Martian Schism**—a generational civil split between defending Venus/Sol (**Solidarity**) and pouring Mars's surplus into deep-galaxy arks (**Departure**). |

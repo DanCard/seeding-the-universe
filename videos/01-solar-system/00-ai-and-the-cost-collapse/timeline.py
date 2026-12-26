@@ -31,13 +31,13 @@ DIALOGUE = [
         ("VIKTOR", "And that unlocks the single rule of cheap space engineering: never ship a megastructure from Earth. Ship a single five hundred tonne robotic seed factory — and let it eat the destination world.", 0.0),
     ]),
     ("vo_06_mercury.mp3", [
-        ("NOVA", "Land one five-hundred-tonne smelter on iron-rich Mercury, where sunlight is ten times brighter than on Earth. Within decades, self-replicating robots coat the horizon in mirrors — unlocking five point five zettawatts of free solar power.", 0.0),
+        ("NOVA", "Land one five-hundred-tonne smelter on iron-rich Mercury, where sunlight is ten times brighter than on Earth. Within decades, self-replicating robots coat the horizon in mirrors — unlocking eleven point three zettawatts of free solar power.", 0.0),
     ]),
     ("vo_07_forge.mp3", [
         ("VELA", "From that moment on, Earth pays nothing. Mercury's solar swarm refines its own metal into Venus's permanent sunshade, powers hundred-kilometer mass drivers, and funds the entire reconstruction of the Solar System.", 0.0),
     ]),
     ("vo_08_next.mp3", [
-        ("ARTHUR", "With AI labor free and solar energy limitless, terraforming stops being a budget fantasy — and becomes pure orbital mechanics. Next: freezing Venus's ninety-two-bar sky into snow.", 0.0),
+        ("ARTHUR", "With AI labor free, compact fusion unlocked for the outer system, and solar energy limitless, terraforming stops being a budget fantasy — and becomes pure orbital mechanics. Next: freezing Venus's ninety-two-bar sky into snow.", 0.0),
     ]),
     ("vo_09_end.mp3", [
         ("NOVA", "The labor is free. Now let's do the physics.", 0.0),
@@ -142,7 +142,7 @@ TIMELINE = [
         clip_name="ai_06", still_name="ai_06.png", vo_name="vo_06_mercury.mp3",
         banner_title="MERCURY SEEDING  ·  YEAR +25",
         banner_sub="10.6x EARTH SUNLIGHT  ·  IRON-RICH CRUST",
-        hud_lines=("500 t SEED -> 5.54 ZW FORGE", "SELF-REPLICATING MIRROR SWARM"),
+        hud_lines=("500 t SEED -> 11.3 ZW FORGE", "SELF-REPLICATING MIRROR SWARM"),
         hud_color="0xFFB347",
         ken_burns="pan_right",
         label="7. Seeding Mercury (NOVA)",
@@ -152,7 +152,7 @@ TIMELINE = [
         clip_name="ai_07", still_name="ai_07.png", vo_name="vo_07_forge.mp3",
         banner_title="THE SOLAR FORGE  ·  YEAR +80",
         banner_sub="OFF-WORLD COMPOUNDING  ·  ZERO EARTH BUDGET",
-        hud_lines=("POWER: 5.54 x 10^21 WATTS", "POWERS VENUS SHADE & MARS"),
+        hud_lines=("POWER: 1.13 x 10^22 WATTS", "FUSION + SOLAR REBUILD SOL"),
         hud_color="0xFFB347",
         ken_burns="zoom_out",
         label="8. Mercury's Solar Forge (VELA)",
@@ -160,9 +160,9 @@ TIMELINE = [
     Shot(
         "visual", 8.0,
         clip_name="ai_08", still_name="ai_08.png", vo_name="vo_08_next.mp3",
-        banner_title="NEXT: VENUS & MARS  ·  YEAR +100 -> +1,850",
+        banner_title="NEXT: VENUS & MARS  ·  YEAR +100 -> +1,100",
         banner_sub="PURE ORBITAL MECHANICS AT PLANETARY SCALE",
-        hud_lines=("VENUS: 409 M SEAS (~YEAR +1,550)", "MARS: 0.42 G @ 1.20 AU (~+1,850)"),
+        hud_lines=("VENUS: 409 M SEAS (YEAR +450)", "MARS: 0.42 G @ 1.20 AU (+1,100)"),
         hud_color="0x5CE1E6",
         ken_burns="zoom_in",
         label="9. Next: Venus & Mars (ARTHUR)",
