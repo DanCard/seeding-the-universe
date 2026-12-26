@@ -1,6 +1,6 @@
 # Session Handoff: SEEDING THE UNIVERSE
 
-*Last updated: 2026-12-26 ~09:24 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
+*Last updated: 2026-12-26 ~13:44 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
 
 ---
 
@@ -69,11 +69,11 @@
 
 | Part | Folder | Latest render (`out/`) | Length | Visuals |
 | :-: | :--- | :--- | :-: | :--- |
-| 0 | `00-ai-and-the-cost-collapse` | `…-20261225-155029.mp4` | 127.2s | ✅ **8/8 Flow clips** *(compressed timeline VO/HUD)* |
-| 1 | `01-venus-shade-and-snow` | `…-20261225-155101.mp4` | 139.4s | ✅ **8/8 Flow clips** *(compressed timeline VO/HUD)* |
-| 2 | `02-mercury-the-double-engine` | `…-20261225-155134.mp4` | 139.7s | Stills only *(compressed timeline VO/HUD)* |
-| 3 | `03-vesta-and-the-sandbag-ring` | `…-20261226-091632.mp4` | 156.3s | Stills only *(compressed timeline + Part 3→4 heat bridge)* |
-| 4 | `04-cooling-mars-and-shepherd-titan` | `…-20261226-091710.mp4` | 154.6s | 1/8 local H3 clip (`cm_05_h3.mp4`); exact-scale `cm_08` v5; Part 3→4 heat bridge; rest stills |
+| 0 | `00-ai-and-the-cost-collapse` | `…-20261225-155029.mp4` | 127.2s | ✅ **8/8 Flow** · 🌐 **LIVE YouTube** (`youtu.be/ZGP-38DxntI`) |
+| 1 | `01-venus-shade-and-snow` | `…-20261225-155101.mp4` | 139.4s | ✅ **8/8 Flow** · 🌐 **LIVE YouTube** (`youtu.be/6sWnevjUhYQ`) |
+| 2 | `02-mercury-the-double-engine` | `…-20261226-094356.mp4` | 139.7s | ✅ **8/8 Flow** · 🌐 **LIVE YouTube** (`youtu.be/qCNYNRuNxho`) |
+| 3 | `03-vesta-and-the-sandbag-ring` | `…-20261226-101457.mp4` | 156.3s | ✅ **8/8 Flow** · 🌐 **LIVE YouTube** (`youtu.be/mnoj4jZu814`) |
+| 4 | `04-cooling-mars-and-shepherd-titan` | `…-20261226-103357.mp4` | 154.6s | ✅ **7/8 Flow** + exact-scale `cm_08` · 🌐 **LIVE YouTube** (`youtu.be/8p_nSQCDG7w`) |
 
 - Older renders are in each `out/archive/`; replaced keyframes are in `frames/archive/`
 - **Keyframes checked (12:20–14:44 PT):** `me_07`, `vr_04`, `cm_05` approved as-is
@@ -86,7 +86,7 @@
 ## 5. Google Flow Workflow
 
 - **Account:** `daniecarde55@gmail.com` (PRO, `/u/2/`); visible watermark off; credits reset Jan 8 at 8:58 PM
-- **Credits:** **666 Google Flow credits** remaining (verified 2026-12-25 13:01 PT, after all 16 clips of Parts 0 & 1)
+- **Credits:** **90 Google Flow credits** remaining on `daniecarde55@gmail.com` (verified 2026-12-26 10:32 PT, after all 40 clips of Parts 0–4; owner also has 2 additional Flow accounts)
 - **Settings:** Video → Frames (start frame), 16:9, 720p, 8s, x1, **Omni 1.2 Flash** (24 credits per clip)
   - Fallback: **Veo 3.1 - Lite** (10 credits per clip)
 - **Upload note:** browser subagents launched from this repo have workspace root `/home/dcar/projects/seeding-the-universe` and can upload frames directly from `videos/01-solar-system/<ep>/frames/` (no staging copy into `../terraform-venus-mars` needed anymore; clean up/archive old `tmp_part0_frames/` and `tmp_part1_frames/` in `../terraform-venus-mars/neon/out/` when convenient).
@@ -95,6 +95,9 @@
   2. Rename to `<shot>_flow.mp4`
   3. Match files by the UUID suffix in the name (one file once came down as just `i.mp4`)
 - **Part 1 Flow project:** `https://flow.google.com/u/2/project/1d67ee20-b0e0-49c4-a152-cf0383368c98` (all 8 clips complete & downloaded).
+- **Part 2 Flow project:** `https://flow.google.com/u/2/project/2f2e3d65-b254-4813-9371-ff9774049f50` (all 8 clips complete & downloaded, 0 errors/rerolls).
+- **Part 3 Flow project:** `https://flow.google.com/u/2/project/1aa13728-f2ec-4c55-967a-a327668b74a6` (all 8 clips complete & downloaded via DevTools network capture, 0 errors/rerolls).
+- **Part 4 Flow project:** `https://flow.google.com/u/2/project/cd6c55ec-d365-4e34-b440-a1d466612408` (all 8 clips complete & downloaded via DevTools network capture, 0 errors/rerolls; `cm_08_flow.mp4` archived because Omni morphed Venus & Mars into Earth continents mid-clip).
 
 ---
 
@@ -129,16 +132,13 @@ Compress Arc I timeline with early fusion (Venus +450, Mars +1,100) and fix cm_0
 
 ## 7. Next Steps (in order)
 
-1. **Owner review:**
-   - Watch **Part 1** (`01-venus-shade-and-snow-20261225-130127.mp4` — now 8/8 Flow clips) and listen to the permanent voice cast.
-   - Watch **Part 4** (`04-cooling-mars-and-shepherd-titan-20261225-124553.mp4`), especially shot 6 (`cm_05_h3.mp4`, local MiniMax-H3 pilot) and shot 9 (`cm_08.png` v3 — Mars is still partly red; decide whether to keep or reroll greener).
-2. **Choose animation strategy for Parts 2–4 (24 clips remaining, or 23 keeping `cm_05_h3`):**
-   - **Flow Omni 1.2 Flash:** 24 × 24 = 576 credits (fits inside 666 credits, leaving ~90 credits until Jan 8).
-   - **Flow Veo 3.1 - Lite:** 24 × 10 = 240 credits (leaves ~426 credits for Track #1 action episodes).
-   - **Local MiniMax-H3 (pinned start+end):** 0 credits, ~8–12 min/clip overnight; saves all 666 Flow credits for Track #1 human/NOVA action episodes.
-   - **Hybrid:** Flow for hero shots (e.g. `vr_04`, `cm_08`, Mercury Forge), local H3 for calmer orbital vistas.
-3. **Commit / push** when the owner asks.
-4. **Track #1 action episodes:** Ep 0.1 *"Breach at the Sahara Gate"* (Sola + NOVA) and Ep 1.1 *"Shattering Vesta"* (Vela + NOVA), reusing Flow clips from Track #2.
+1. **Commit & push** the Parts 2–4 thumbnails, live YouTube URLs (`youtube-publishing.md`), Reddit post links, and `handoff.md` when ready.
+2. **Post the Reddit writeup** (`plans/reddit-mars-venus-post.md` — now linked to the full 5-part YouTube playlist & GitHub physics scripts) to `r/terraforming`, `r/IsaacArthur`, `r/worldbuilding`, etc.
+3. **Track #1 action episodes** (`stories/series-outline.md`):
+   - **Ep 0.1 — *"Breach at the Sahara Gate"*** (`YEAR +45`, Sola + NOVA)
+   - **Ep 1.1 — *"Shattering Vesta"*** (`YEAR +145`, Vela + NOVA — directly reuses our Part 3 Flow clips!)
+   - **Ep 1.2 — *"The Churn"*** (`YEAR +1,010`, Vela's descendant + NOVA — directly reuses our Part 4 Flow clips!)
+4. **Arc II (*The Star Rail*) explainers / episodes** (Jovian Rail, Alpha Centauri Rail, Spear Ships).
 
 ---
 

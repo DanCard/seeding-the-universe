@@ -74,6 +74,14 @@ Under the flat equatorial ring (`1.59%` view factor), Mars glows as a calm **`2,
 All calculations are open-source runnable Python scripts if you want to check or fork the numbers:
 `https://github.com/DanCard/seeding-the-universe/tree/main/physics`
 
+I also put together a 5-part animated hard-physics video breakdown (~12 min total) covering each step:
+- **Full Playlist:** https://www.youtube.com/playlist?list=PLBguLDoy4guQ
+- **Part 0 — Why Terraforming Becomes Almost Free (AI + 11.3 ZW Mercury Forge):** https://youtu.be/ZGP-38DxntI
+- **Part 1 — Freezing Hell & Venus's Oceans in 450 Years:** https://youtu.be/6sWnevjUhYQ
+- **Part 2 — Moving Mercury With Its Own Rock:** https://youtu.be/qCNYNRuNxho
+- **Part 3 — Shattering Vesta Into an Orbital Sandbag Ring:** https://youtu.be/mnoj4jZu814
+- **Part 4 — Beating the 6,000-Year Cool-Down & Shepherd Titan:** https://youtu.be/8p_nSQCDG7w
+
 ---
 
 ## Internal Production Note: 5-Video Deep-Dive Slate (`~2:00` Each) → Reusable in Action Story #1
