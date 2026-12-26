@@ -152,6 +152,7 @@ Compress Arc I timeline with early fusion (Venus +450, Mars +1,100) and fix cm_0
   - Master plan: `plans/terraforming-the-universe.md`
   - Reddit post (title locked): `plans/reddit-mars-venus-post.md`
   - Stories: `stories/character-and-action-bible.md`, `stories/series-outline.md`
+  - Technical notes: `notes/fusion-timeline-compression.md`
 - **Physics scripts:** `physics/` (`earth_greening`, `mercury_rock_mars`, `orbital_sandbag_ring`, `hot_mars`, `ganymede_mass_accel_plan`, `venus_fast`, `interstellar_physics`)
 - **Pipeline commands** (run from the repo root):
   - Keyframes: `python3 -m pipeline.keyframes <ep> [--shots ID ...] [--force]`
