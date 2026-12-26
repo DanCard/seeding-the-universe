@@ -5,7 +5,34 @@
 
 ---
 
-## Locked Title
+## Short 5-Bullet Version (Recommended Copy-Paste for Reddit)
+
+**Title:**
+`A coupled hard-physics blueprint for terraforming Venus (~450 yr) and Mars (~1,100 yr) — 5-part animated breakdown + open-source Python physics`
+
+**Body:**
+
+I've been building a hard-sci-fi universe (*Seeding the Universe*) around terraforming **Venus and Mars simultaneously as a coupled orbital system** — super-AI robotics + early compact fusion, zero magic tech, and every big number backed by runnable Python scripts:
+
+- **1. Why it doesn't cost quadrillions:** Instead of shipping hardware from Earth, land one `500-tonne` self-replicating robotic seed factory on iron-rich Mercury (`10.6×` Earth sunlight) to grow an **`11.3 ZW` Solar Forge** (`0.003%` of the Sun's light) — making marginal labor and inner-system energy effectively free.
+- **2. Venus gets `409 m` oceans in `~450 years`:** A permanent L1 sunshade freezes Venus's `92 bar` CO₂ sky into `~700 m` of dry-ice snow. Half ships to Mars along *The Lane*; the other half reacts with unpowered solid-`H₂` capsules fired inward by fusion-powered Jupiter Dippers (`CO₂ + 2H₂ → C + 2H₂O`), filling Venus's seas centuries before Mars finishes.
+- **3. Mercury moves itself to Venus using its own rock (`500 yr`):** Rather than wasting Jovian ice as propellant, Mercury fires **`13.0%` of its own crust** (`4.29 × 10²² kg`) retrograde at `108 → 74 km/s`. Recoil spirals Mercury out to `0.723 AU` by **Year +700** (giving Venus real tides and total solar eclipses), while the iron-rock stream hits Mars head-on at `45 km/s` — supplying `~70%` of Mars's braking to `1.20 AU` and saving `100%` of Jupiter's ice.
+- **4. Shattering 4 Vesta into an orbital "Sandbag Ring":** Direct `45 km/s` hits would splash-erode bare Mars, and orbital coilguns are too fragile for `20 billion t/s`. Instead, capture dry basalt protoplanet **4 Vesta** inside Mars's `8,637 km` Roche limit (`0.05%` of Mercury's Forge) to form a **`5,000 → 28,000 km` glowing `2,251 K` ring** that stops incoming boulders cold, radiates `6.94 ZW` straight to space, pulls Mars to `1.20 AU`, and rains rock down below escape speed (`≤3.5 km/s`).
+- **5. Beating Mars's `6,000-year` cool-down (`YEAR +1,100`):** Keep enlarged Mars (`3,940 km`, `0.420 g`) 100% dry so bare `T⁴` freezes the magma mantle in `~335 yr` (avoiding a `1.4 Myr` steam greenhouse), then use fusion-powered autonomous excavators (`~76 TW`) to churn and terrace the top `1 km` of basalt in `~65 yr` before lowering Mars's orbital ice Snowbank (`45%` global ocean).
+
+**Links:**
+- **5-Part Animated YouTube Series (~12 min total):** https://www.youtube.com/playlist?list=PLBguLDoy4guQ
+- **Full Master Plan (Earth → Solar System → Star Rail → Galactic):** https://github.com/DanCard/seeding-the-universe/blob/main/plans/terraforming-the-universe.md
+- **Story Outline (4-Arc Action Series):** https://github.com/DanCard/seeding-the-universe/blob/main/stories/series-outline.md
+- **Runnable Python Physics Scripts:** https://github.com/DanCard/seeding-the-universe/tree/main/physics
+
+Roast my physics — where does this break first?
+
+---
+
+## Detailed Long-Form Version (Backup / Deep-Dive Replies)
+
+### Locked Long Title
 **A coupled hard-physics blueprint for terraforming Venus (~450 yr) & Mars (~1,100 yr) with early fusion (shattering Vesta into an orbital "Sandbag Ring", moving Mercury with its own rock, and beating the 6,000-year crust cool-down)**
 
 ---

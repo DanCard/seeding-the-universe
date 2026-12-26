@@ -1,12 +1,12 @@
 # Session Handoff: SEEDING THE UNIVERSE
 
-*Last updated: 2026-12-26 ~13:44 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
+*Last updated: 2026-12-26 ~14:16 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
 
 ---
 
 ## 1. Repo State
 
-- **GitHub:** `https://github.com/DanCard/seeding-the-universe` (`main`, public) — **synced with `origin/main`**
+- **GitHub:** `https://github.com/DanCard/seeding-the-universe` (`main`, public) — **`d90600f` on `origin/main`** (small uncommitted update to `plans/reddit-mars-venus-post.md` and `handoff.md`, see §6)
 - **Read-only predecessor repos:** `../terraform-venus-mars` (`master` @ `68f1306`), `../colonize-other-solar-systems`
 
 ---
@@ -34,6 +34,10 @@
     - **Phase 0 Vesta (`YEAR +100 → +150`)** + **500-yr Unmaking (`YEAR +150 → +650`)** via `11.3 ZW` Mercury Forge (`13.0%` rock) + wider `5,000 → 28,000 km` Sandbag Ring (`24.5×` Mars area, `6.94 ZW` @ `2,251 K`, `T_Mars = 2,358 K`).
     - **Mars Reborn by `YEAR +1,100`** (`3,940 km`, `0.420 g`, `1.200 AU`, `45%` ocean, 750 yr earlier); **Shepherd Titan `YEAR +750 → +2,550`**.
     - Updated `physics/`, `canon/`, `stories/`, `plans/`, all 5 episode `script.md` + `timeline.py` + 17 affected VO MP3s (old MP3s archived in `audio/archive/`), and re-assembled Parts 0–4.
+    - Added technical reference note: `notes/fusion-timeline-compression.md`.
+11. **All 5 Arc I Explainers LIVE on YouTube (`@DanielCardenas1`, `PLBguLDoy4guQ`):**
+    - Animated Parts 2–4 in Google Flow (Parts 0–3 8/8 Flow; Part 4 7/8 Flow + exact-scale `cm_08.png` zoom-in), generated custom `1280×720` thumbnails for all 5 parts, published all 5 Public with zero copyright notices, and cross-linked Part 0 ↔ Part 4.
+    - Added short 5-bullet Reddit post to `plans/reddit-mars-venus-post.md` and submitted to `r/IsaacArthur` (awaiting moderator approval as of 2026-12-26 ~14:09 PT).
 
 ---
 
@@ -114,30 +118,24 @@
 ## 6. Uncommitted Changes
 
 - **Modified:**
-  - `physics/mercury_rock_mars.py`, `physics/orbital_sandbag_ring.py` (500-yr delivery, `11.3 ZW` Forge, `5,000 → 28,000 km` Sandbag Ring)
-  - `canon/decisions.md`, `canon/glossary.md`
-  - `stories/character-and-action-bible.md`, `stories/series-outline.md`
-  - `plans/terraforming-the-universe.md`, `plans/reddit-mars-venus-post.md`
-  - `videos/01-solar-system/00–04`: `script.md`, `timeline.py`, 17 regenerated `audio/vo_*.mp3` clips (superseded MP3s archived in `audio/archive/`)
-  - `videos/01-solar-system/04-cooling-mars-and-shepherd-titan/frames/cm_08.png` (v5 exact-scale composite)
-  - `handoff.md`
-- **Ignored by git (local renders updated):** Parts 0–4 timestamped MP4s (`…-20261225-155029.mp4` through `…-155246.mp4`; older renders archived in `out/archive/`).
+  - `plans/reddit-mars-venus-post.md` (added concise 5-bullet Reddit copy-paste version at top)
+  - `handoff.md` (updated session summary, `r/IsaacArthur` modqueue note, and clean §6/§7)
 
 **Suggested commit message** (owner must ask first):
 ```
-Compress Arc I timeline with early fusion (Venus +450, Mars +1,100) and fix cm_08 planet scale
+Add concise 5-bullet Reddit post draft and update session handoff
 ```
 
 ---
 
 ## 7. Next Steps (in order)
 
-1. **Commit & push** the Parts 2–4 thumbnails, live YouTube URLs (`youtube-publishing.md`), Reddit post links, and `handoff.md` when ready.
-2. **Post the Reddit writeup** (`plans/reddit-mars-venus-post.md` — now linked to the full 5-part YouTube playlist & GitHub physics scripts) to `r/terraforming`, `r/IsaacArthur`, `r/worldbuilding`, etc.
+1. **Monitor `r/IsaacArthur` post** (currently awaiting moderator approval); once live, reply to physics feedback and cross-post to `r/terraforming` / `r/worldbuilding`.
+2. **Commit & push** the tiny `reddit-mars-venus-post.md` + `handoff.md` update when convenient.
 3. **Track #1 action episodes** (`stories/series-outline.md`):
-   - **Ep 0.1 — *"Breach at the Sahara Gate"*** (`YEAR +45`, Sola + NOVA)
-   - **Ep 1.1 — *"Shattering Vesta"*** (`YEAR +145`, Vela + NOVA — directly reuses our Part 3 Flow clips!)
-   - **Ep 1.2 — *"The Churn"*** (`YEAR +1,010`, Vela's descendant + NOVA — directly reuses our Part 4 Flow clips!)
+   - **Recommended next build — Ep 1.1 *"Shattering Vesta"*** (`YEAR +145`, Vela + NOVA — directly reuses Part 3's Vesta/Ring Flow clips + locks reusable NOVA/Vela character reference sheets).
+   - **Or chronological start — Ep 0.1 *"Breach at the Sahara Gate"*** (`YEAR +45`, Sola + NOVA — Earth's Great Sahara Sea & Sahara Glass Shard origin).
+   - **Ep 1.2 — *"The Churn"*** (`YEAR +1,010`, Vela's descendant + NOVA — reuses Part 4's Flow clips).
 4. **Arc II (*The Star Rail*) explainers / episodes** (Jovian Rail, Alpha Centauri Rail, Spear Ships).
 
 ---
