@@ -1,12 +1,12 @@
 # Session Handoff: SEEDING THE UNIVERSE
 
-*Last updated: 2026-12-26 ~14:16 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
+*Last updated: 2026-12-26 ~17:52 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
 
 ---
 
 ## 1. Repo State
 
-- **GitHub:** `https://github.com/DanCard/seeding-the-universe` (`main`, public) — **`d90600f` on `origin/main`** (small uncommitted update to `plans/reddit-mars-venus-post.md` and `handoff.md`, see §6)
+- **GitHub:** `https://github.com/DanCard/seeding-the-universe` (`main`, public) — Action Series Ep 1.1 *"Shattering Vesta"* & reusable character reference sheets committed on `main`
 - **Read-only predecessor repos:** `../terraform-venus-mars` (`master` @ `68f1306`), `../colonize-other-solar-systems`
 
 ---
@@ -38,6 +38,12 @@
 11. **All 5 Arc I Explainers LIVE on YouTube (`@DanielCardenas1`, `PLBguLDoy4guQ`):**
     - Animated Parts 2–4 in Google Flow (Parts 0–3 8/8 Flow; Part 4 7/8 Flow + exact-scale `cm_08.png` zoom-in), generated custom `1280×720` thumbnails for all 5 parts, published all 5 Public with zero copyright notices, and cross-linked Part 0 ↔ Part 4.
     - Added short 5-bullet Reddit post to `plans/reddit-mars-venus-post.md` and submitted to `r/IsaacArthur` (awaiting moderator approval as of 2026-12-26 ~14:09 PT).
+12. **Track #1 Action Pilot Built — Action Series Arc 1, Episode 1: *"Shattering Vesta"* (`YEAR +145`, Vela + NOVA vs. Kira):**
+    - Separated the two parallel video series cleanly on disk: **Documentary / Physics Explainers** remain in `videos/01-solar-system/00-..04-` (Parts 0–4), while **Action Story Series** episodes live under `videos/stories/` (`ep1-1-shattering-vesta`, etc.) with clear on-screen labeling (`ACTION SERIES · ARC 1, EPISODE 1`).
+    - Created 3 reusable 3-view live-action **Character Reference Sheets** in `stories/references/` via Nano Banana: `vela_ref.png` (ultrawhite skin, bright crimson-red hair, steady electric-blue eyes, charcoal-titanium EVA rig, blue Sahara-glass shard), `nova_ref.png` (matte-white ceramic & titanium female android, glowing cyan irises), and `kira_ref.png` (Starfarer strike commander rival in deep-navy/crimson armor).
+    - Fixed stale `YEAR +395` → `YEAR +145` for Vela in `stories/character-and-action-bible.md`.
+    - Added `"KIRA"` (`kokoro: bf_emma`, `en-gb`, `1.04`) and kinetic `"roche_action"` (`116 BPM`, Dm) score preset to `pipeline/audio.py`.
+    - Built self-contained `videos/stories/ep1-1-shattering-vesta/` (`script.md`, `timeline.py`, 5 reference-locked action keyframes `sv_01`–`sv_05`, 4 reused Explainer Part 3 Flow clips `vr_03`–`vr_06`, 10 multi-character dialogue VO MP3s + `score_bed.wav`), opening with an animated Vesta context intro (`vr_03_flow.mp4` + Vela VO explaining what 4 Vesta is and why we're shattering it around Mars) before cutting into the Roche-limit raid. Assembled `out/ep1-1-shattering-vesta-20261226-175029.mp4` (`158.5s`, `1080p 24fps`; earlier render archived in `out/archive/`).
 
 ---
 
@@ -51,6 +57,7 @@
 | `ARTHUR` | British chief orbital physicist | kokoro | `bm_george`, `en-gb` |
 | `VIKTOR` | Slavic chief industrial / mass-driver engineer | edge | `pl-PL-MarekNeural` |
 | `RYAN` | Modern British flight director | edge | `en-GB-RyanNeural` |
+| `KIRA` | Starfarer strike commander (Ep 1.1 rival) | kokoro | `bf_emma`, `en-gb`, speed 1.04 |
 
 **Environment setup (already done on `bosgame`):**
 - `.venv/` (gitignored) holds `kokoro-onnx`, `soundfile`, `numpy`, `edge-tts`
@@ -78,6 +85,12 @@
 | 2 | `02-mercury-the-double-engine` | `…-20261226-094356.mp4` | 139.7s | ✅ **8/8 Flow** · 🌐 **LIVE YouTube** (`youtu.be/qCNYNRuNxho`) |
 | 3 | `03-vesta-and-the-sandbag-ring` | `…-20261226-101457.mp4` | 156.3s | ✅ **8/8 Flow** · 🌐 **LIVE YouTube** (`youtu.be/mnoj4jZu814`) |
 | 4 | `04-cooling-mars-and-shepherd-titan` | `…-20261226-103357.mp4` | 154.6s | ✅ **7/8 Flow** + exact-scale `cm_08` · 🌐 **LIVE YouTube** (`youtu.be/8p_nSQCDG7w`) |
+
+### Action Story Series (`videos/stories/`)
+
+| Episode | Folder | Latest render (`out/`) | Length | Visuals |
+| :-: | :--- | :--- | :-: | :--- |
+| Arc 1, Ep 1 | `ep1-1-shattering-vesta` | `…-20261226-175029.mp4` | 158.5s | ✅ **4/9 Flow** (reused Explainer Pt 3) + **5/9 ref-locked keyframes** (`sv_01`–`sv_05`) |
 
 - Older renders are in each `out/archive/`; replaced keyframes are in `frames/archive/`
 - **Keyframes checked (12:20–14:44 PT):** `me_07`, `vr_04`, `cm_05` approved as-is
@@ -117,25 +130,19 @@
 
 ## 6. Uncommitted Changes
 
-- **Modified:**
-  - `plans/reddit-mars-venus-post.md` (added concise 5-bullet Reddit copy-paste version at top)
-  - `handoff.md` (updated session summary, `r/IsaacArthur` modqueue note, and clean §6/§7)
-
-**Suggested commit message** (owner must ask first):
-```
-Add concise 5-bullet Reddit post draft and update session handoff
-```
+- None (clean working tree after committing Action Series Ep 1.1 *"Shattering Vesta"* + `stories/references/`). Local-only gitignored artifacts (`clips/`, `score_bed.wav`, `out/*.mp4`, `archive/`) live in `videos/stories/ep1-1-shattering-vesta/`.
 
 ---
 
 ## 7. Next Steps (in order)
 
-1. **Monitor `r/IsaacArthur` post** (currently awaiting moderator approval); once live, reply to physics feedback and cross-post to `r/terraforming` / `r/worldbuilding`.
-2. **Commit & push** the tiny `reddit-mars-venus-post.md` + `handoff.md` update when convenient.
-3. **Track #1 action episodes** (`stories/series-outline.md`):
-   - **Recommended next build — Ep 1.1 *"Shattering Vesta"*** (`YEAR +145`, Vela + NOVA — directly reuses Part 3's Vesta/Ring Flow clips + locks reusable NOVA/Vela character reference sheets).
-   - **Or chronological start — Ep 0.1 *"Breach at the Sahara Gate"*** (`YEAR +45`, Sola + NOVA — Earth's Great Sahara Sea & Sahara Glass Shard origin).
-   - **Ep 1.2 — *"The Churn"*** (`YEAR +1,010`, Vela's descendant + NOVA — reuses Part 4's Flow clips).
+1. **Review Ep 1.1 master (`videos/stories/ep1-1-shattering-vesta/out/ep1-1-shattering-vesta-20261226-175029.mp4`):**
+   - Check the new self-contained 4 Vesta opening intro, `VELA` / `NOVA` / `KIRA` dialogue pacing, `roche_action` score, and reference-locked shots `sv_01`–`sv_05`.
+   - Animate the 5 new action shots (`sv_01`–`sv_05`) in **Google Flow** (5 × 24 = 120 credits on Omni 1.2 Flash across Flow accounts, or 5 × 10 = 50 credits on Veo 3.1 Lite within remaining 90 credits on account 1) — emphasizing NOVA's smooth sinusoidal cyan iris pulse in `sv_03` and `sv_05` — then drop `sv_01_flow.mp4`–`sv_05_flow.mp4` into `clips/` and re-run `python3 -m pipeline.assemble videos/stories/ep1-1-shattering-vesta`.
+2. **Monitor `r/IsaacArthur` post**; once live, reply to physics feedback and cross-post to `r/terraforming` / `r/worldbuilding`.
+3. **Next Track #1 action episodes** (`stories/series-outline.md`):
+   - **Ep 0.1 *"Breach at the Sahara Gate"*** (`YEAR +45`, Sola + NOVA — reuses `nova_ref.png`, adds `sola_ref.png` + `vespera_ref.png`).
+   - **Ep 1.2 *"The Churn"*** (`YEAR +1,010`, Vela's descendant + NOVA — reuses Part 4 Flow clips + `nova_ref.png`).
 4. **Arc II (*The Star Rail*) explainers / episodes** (Jovian Rail, Alpha Centauri Rail, Spear Ships).
 
 ---

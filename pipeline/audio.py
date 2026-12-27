@@ -45,6 +45,8 @@ VOICES: dict[str, tuple[str, str, str, str]] = {
     "LYRA":   ("edge",   "zh-CN-XiaoxiaoNeural", "+0%",   "+0Hz"),  # Albedo Lineage — Yellow Hair (Arc I/II)
     "VELA":   ("kokoro", "af_sky",               "en-us", "1.02"),  # Albedo Lineage — Red Hair (Vela / Rhea)
     "RHEA":   ("kokoro", "af_sky",               "en-us", "1.02"),  # Albedo Lineage — Red Hair (Arc III)
+    # Action Episode Rivals / Guest Leads
+    "KIRA":   ("kokoro", "bf_emma",              "en-gb", "1.04"),  # Starfarer Strike Commander (Ep 1.1 rival — sharp British command tone)
     # Male Specialists / Directors
     "ARTHUR": ("kokoro", "bm_george",            "en-gb", "1.00"),  # Senior British Orbital Physicist (classic BBC tone)
     "VIKTOR": ("edge",   "pl-PL-MarekNeural",    "+0%",   "+0Hz"),  # Slavic Chief Mass-Driver & Industrial Engineer
@@ -99,6 +101,15 @@ SCORE_PRESETS: dict[str, tuple[float, list[tuple[float, ...]]]] = {
             (43.65,  87.31, 130.81, 174.61, 220.00),  # F
             (65.41,  98.00, 130.81, 196.00, 261.63),  # C
             (49.00,  98.00, 146.83, 196.00, 246.94),  # G
+        ],
+    ),
+    "roche_action": (
+        116.0,
+        [
+            (73.42, 110.00, 146.83, 174.61, 220.00),  # Dm (driving action)
+            (65.41,  98.00, 130.81, 174.61, 233.08),  # C/Bb tension
+            (58.27,  87.31, 116.54, 174.61, 220.00),  # Bbmaj7
+            (55.00, 110.00, 138.59, 164.81, 220.00),  # A7 (resolve to Dm)
         ],
     ),
 }
