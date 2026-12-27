@@ -39,12 +39,12 @@ import numpy as np
 #   ("kokoro", voice_name, lang, speed)
 #   ("edge",   voice_name, rate, pitch)
 VOICES: dict[str, tuple[str, str, str, str]] = {
-    # Female Leads
-    "NOVA":   ("kokoro", "jf_alpha",             "en-us", "1.02"),  # Immortal female android (bright Japanese timbre, fluent English)
-    "SOLA":   ("edge",   "zh-CN-XiaoxiaoNeural", "+0%",   "+0Hz"),  # Albedo Lineage — Yellow Hair (Sola / Lyra)
-    "LYRA":   ("edge",   "zh-CN-XiaoxiaoNeural", "+0%",   "+0Hz"),  # Albedo Lineage — Yellow Hair (Arc I/II)
-    "VELA":   ("kokoro", "af_sky",               "en-us", "1.02"),  # Albedo Lineage — Red Hair (Vela / Rhea)
-    "RHEA":   ("kokoro", "af_sky",               "en-us", "1.02"),  # Albedo Lineage — Red Hair (Arc III)
+    # Female Leads (voice strictly matched to character appearance — canon 2026-12-26)
+    "NOVA":   ("kokoro", "jf_alpha",             "en-us", "1.02"),  # Immortal female android (Japanese facial aesthetic, bright Japanese-English timbre)
+    "SOLA":   ("kokoro", "af_bella",             "en-us", "1.02"),  # Albedo Lineage — Blonde/Yellow Hair (clean native English)
+    "LYRA":   ("kokoro", "af_bella",             "en-us", "1.02"),  # Albedo Lineage — Blonde/Yellow Hair (Arc I/II, clean native English)
+    "VELA":   ("kokoro", "af_sky",               "en-us", "1.02"),  # Albedo Lineage — Blonde Lead Ep 1.1 (clean native English)
+    "RHEA":   ("kokoro", "af_sky",               "en-us", "1.02"),  # Albedo Lineage — Arc III (clean native English)
     # Action Episode Rivals / Guest Leads
     "KIRA":   ("kokoro", "bf_emma",              "en-gb", "1.04"),  # Starfarer Strike Commander (Ep 1.1 rival — sharp British command tone)
     # Male Specialists / Directors

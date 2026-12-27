@@ -1,6 +1,6 @@
 # Session Handoff: SEEDING THE UNIVERSE
 
-*Last updated: 2026-12-26 ~17:52 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
+*Last updated: 2026-12-26 ~19:17 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
 
 ---
 
@@ -43,7 +43,11 @@
     - Created 3 reusable 3-view live-action **Character Reference Sheets** in `stories/references/` via Nano Banana: `vela_ref.png` (ultrawhite skin, bright crimson-red hair, steady electric-blue eyes, charcoal-titanium EVA rig, blue Sahara-glass shard), `nova_ref.png` (matte-white ceramic & titanium female android, glowing cyan irises), and `kira_ref.png` (Starfarer strike commander rival in deep-navy/crimson armor).
     - Fixed stale `YEAR +395` → `YEAR +145` for Vela in `stories/character-and-action-bible.md`.
     - Added `"KIRA"` (`kokoro: bf_emma`, `en-gb`, `1.04`) and kinetic `"roche_action"` (`116 BPM`, Dm) score preset to `pipeline/audio.py`.
-    - Built self-contained `videos/stories/ep1-1-shattering-vesta/` (`script.md`, `timeline.py`, 5 reference-locked action keyframes `sv_01`–`sv_05`, 4 reused Explainer Part 3 Flow clips `vr_03`–`vr_06`, 10 multi-character dialogue VO MP3s + `score_bed.wav`), opening with an animated Vesta context intro (`vr_03_flow.mp4` + Vela VO explaining what 4 Vesta is and why we're shattering it around Mars) before cutting into the Roche-limit raid. Assembled `out/ep1-1-shattering-vesta-20261226-175029.mp4` (`158.5s`, `1080p 24fps`; earlier render archived in `out/archive/`).
+    - Built self-contained `videos/stories/ep1-1-shattering-vesta/` (`script.md`, `timeline.py`, 5 reference-locked action keyframes `sv_01`–`sv_05`, 4 reused Explainer Part 3 Flow clips `vr_03`–`vr_06`, 10 multi-character dialogue VO MP3s + `score_bed.wav`), opening with an animated Vesta context intro (`vr_03_flow.mp4` + Vela VO explaining what 4 Vesta is and why we're shattering it around Mars) before cutting into the Roche-limit raid.
+13. **Action Series v2 Native-AV Rebuild & Canon Alignment (2026-12-26):**
+    - Updated `canon/decisions.md`, `stories/character-and-action-bible.md`, and `pipeline/audio.py` per owner approval: blonde (vivid bright golden-yellow hair, ultrawhite skin, bright blue eyes) lead in Ep 1.1 (`vela_ref.png`); sleek Japanese facial aesthetic for `NOVA` (`nova_ref.png`, old Western ref archived in `stories/references/archive/`) matching her Japanese-English voice; `SOLA`/`LYRA` switched to clean native English (`kokoro: af_bella`) so voice strictly matches on-screen appearance.
+    - Upgraded `pipeline/assemble.py` with `Shot.native_audio=True` (strict 1.0× real-time playback, zero slow-mo stretch, preserves Flow's 48 kHz lip-synced dialogue & SFX normalized via `loudnorm` + `aresample=48000`), `Shot.clip_sfx_vol` (mixes native clip SFX under short VO on wide spectacle shots), and configurable `SCORE_VOLUME` (`0.10` low-volume background music).
+    - Rebuilt Ep 1.1 *"Shattering Vesta"* into a tight **`93.4s` (`13` shots, `10/10` full-motion 1.0× Google Flow)** native lip-sync + SFX cut: generated 4 new high-speed banking/action keyframes (`sv_01_fast.png`, `sv_03_jp.png`, `sv_04b_blow.png`, `sv_05_v2.png`) locally via Qwen-Image-2.1 Turbo and animated 5 native-dialogue **Omni 1.2 Flash** clips (`120 credits` → **`762` credits remaining** on `cardenas.kin@gmail.com`) with airtight orbital-braking physics dialogue + `test_action_dogfight_flow.mp4` + 4 reused Explainer Part 3 clips at 1.0× with native SFX. Assembled `out/ep1-1-shattering-vesta-20261226-191607.mp4` (all superseded clips, VO, and renders archived cleanly in `archive/`).
 
 ---
 
@@ -90,7 +94,7 @@
 
 | Episode | Folder | Latest render (`out/`) | Length | Visuals |
 | :-: | :--- | :--- | :-: | :--- |
-| Arc 1, Ep 1 | `ep1-1-shattering-vesta` | `…-20261226-175029.mp4` | 158.5s | ✅ **4/9 Flow** (reused Explainer Pt 3) + **5/9 ref-locked keyframes** (`sv_01`–`sv_05`) |
+| Arc 1, Ep 1 | `ep1-1-shattering-vesta` | `…-20261226-191607.mp4` | 93.4s | ✅ **10/10 1.0× Flow** (6 native lip-sync/action + SFX · 4 reused Pt 3 + SFX) |
 
 - Older renders are in each `out/archive/`; replaced keyframes are in `frames/archive/`
 - **Keyframes checked (12:20–14:44 PT):** `me_07`, `vr_04`, `cm_05` approved as-is
@@ -102,8 +106,7 @@
 
 ## 5. Google Flow Workflow
 
-- **Account:** `daniecarde55@gmail.com` (PRO, `/u/2/`); visible watermark off; credits reset Jan 8 at 8:58 PM
-- **Credits:** **90 Google Flow credits** remaining on `daniecarde55@gmail.com` (verified 2026-12-26 10:32 PT, after all 40 clips of Parts 0–4; owner also has 2 additional Flow accounts)
+- **Active Flow Account (2026-12-26):** `cardenas.kin@gmail.com` (**762 credits remaining** after Ep 1.1's initial clips, 2 native-AV test clips, and 5 v2 native-dialogue clips = 288 credits). Previous account `daniecarde55@gmail.com` (PRO, `/u/2/`, visible watermark off; credits reset Jan 8 at 8:58 PM) still has **90 credits** remaining.
 - **Settings:** Video → Frames (start frame), 16:9, 720p, 8s, x1, **Omni 1.2 Flash** (24 credits per clip)
   - Fallback: **Veo 3.1 - Lite** (10 credits per clip)
 - **Upload note:** browser subagents launched from this repo have workspace root `/home/dcar/projects/seeding-the-universe` and can upload frames directly from `videos/01-solar-system/<ep>/frames/` (no staging copy into `../terraform-venus-mars` needed anymore; clean up/archive old `tmp_part0_frames/` and `tmp_part1_frames/` in `../terraform-venus-mars/neon/out/` when convenient).
@@ -115,6 +118,7 @@
 - **Part 2 Flow project:** `https://flow.google.com/u/2/project/2f2e3d65-b254-4813-9371-ff9774049f50` (all 8 clips complete & downloaded, 0 errors/rerolls).
 - **Part 3 Flow project:** `https://flow.google.com/u/2/project/1aa13728-f2ec-4c55-967a-a327668b74a6` (all 8 clips complete & downloaded via DevTools network capture, 0 errors/rerolls).
 - **Part 4 Flow project:** `https://flow.google.com/u/2/project/cd6c55ec-d365-4e34-b440-a1d466612408` (all 8 clips complete & downloaded via DevTools network capture, 0 errors/rerolls; `cm_08_flow.mp4` archived because Omni morphed Venus & Mars into Earth continents mid-clip).
+- **Action Series Ep 1.1 (*"Shattering Vesta"*) Flow project:** `https://flow.google.com/project/4fec2394-d6ca-482d-8b00-3d111ab75633` (`cardenas.kin@gmail.com`, `sv_01`–`sv_05` complete & downloaded on Omni 1.2 Flash, 0 errors/rerolls).
 
 ---
 
@@ -130,15 +134,12 @@
 
 ## 6. Uncommitted Changes
 
-- None (clean working tree after committing Action Series Ep 1.1 *"Shattering Vesta"* + `stories/references/`). Local-only gitignored artifacts (`clips/`, `score_bed.wav`, `out/*.mp4`, `archive/`) live in `videos/stories/ep1-1-shattering-vesta/`.
-
----
+- None (clean working tree after committing Action Series Ep 1.1 v2 1.0× native lip-sync/SFX rebuild, blonde Vela + Japanese-aesthetic NOVA updates, and canon/pipeline enhancements). Local-only gitignored assets (`clips/`, `score_bed.wav`, `out/*.mp4`, `archive/`) stay in place on disk.
 
 ## 7. Next Steps (in order)
 
-1. **Review Ep 1.1 master (`videos/stories/ep1-1-shattering-vesta/out/ep1-1-shattering-vesta-20261226-175029.mp4`):**
-   - Check the new self-contained 4 Vesta opening intro, `VELA` / `NOVA` / `KIRA` dialogue pacing, `roche_action` score, and reference-locked shots `sv_01`–`sv_05`.
-   - Animate the 5 new action shots (`sv_01`–`sv_05`) in **Google Flow** (5 × 24 = 120 credits on Omni 1.2 Flash across Flow accounts, or 5 × 10 = 50 credits on Veo 3.1 Lite within remaining 90 credits on account 1) — emphasizing NOVA's smooth sinusoidal cyan iris pulse in `sv_03` and `sv_05` — then drop `sv_01_flow.mp4`–`sv_05_flow.mp4` into `clips/` and re-run `python3 -m pipeline.assemble videos/stories/ep1-1-shattering-vesta`.
+1. **Watch & publish Action Series Ep 1.1 v2 (`videos/stories/ep1-1-shattering-vesta/out/ep1-1-shattering-vesta-20261226-191607.mp4`):**
+   - Full `10/10` 1.0× Google Flow native lip-sync + SFX 1080p master (`93.4s`). Ready for review, custom `1280×720` thumbnail, and YouTube upload (new playlist: *Seeding the Universe — Action Series*).
 2. **Monitor `r/IsaacArthur` post**; once live, reply to physics feedback and cross-post to `r/terraforming` / `r/worldbuilding`.
 3. **Next Track #1 action episodes** (`stories/series-outline.md`):
    - **Ep 0.1 *"Breach at the Sahara Gate"*** (`YEAR +45`, Sola + NOVA — reuses `nova_ref.png`, adds `sola_ref.png` + `vespera_ref.png`).

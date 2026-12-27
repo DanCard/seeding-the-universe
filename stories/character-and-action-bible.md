@@ -30,7 +30,7 @@
 | Era / Arc | Heroine | Hair Color | Role & Signature Skill | Primary Rival (Female) |
 | :--- | :--- | :--- | :--- | :--- |
 | **Arc 0 (`YEAR +45`)** | **Sola** | **Unnatural Bright Yellow** | Hydraulic-swarm skiff pilot & silica-seal engineer at the Great Sahara Sea | **Vespera** (eco-militant saboteur leader trying to blow the Atlantic intake lock) |
-| **Arc I (`YEAR +145`)** | **Vela** | **Unnatural Bright Red** | Daredevil Ringwright tug-pilot orchestrating Vesta's Roche breakup at Mars | **Kira** (ruthless Starfarer raid commander hijacking Vesta's fusion tugs for the Jovian Rail) |
+| **Arc I (`YEAR +145`)** | **Vela** | **Blonde (Vivid Bright Golden-Yellow)** | Daredevil Ringwright tug-pilot orchestrating Vesta's Roche breakup at Mars | **Kira** (ruthless Starfarer raid commander hijacking Vesta's fusion tugs for the Jovian Rail) |
 | **Arc I/II (`YEAR +1,480`)** | **Lyra** | **Unnatural Bright Yellow** | Relativistic Spear Ship courier & Jovian Rail smuggler (ages across centuries via time dilation!) | **Commander Mara** (fierce Gardener fleet captain defending Venus's permanent L1 Shade) |
 | **Arc III (`YEAR +4,500+`)** | **Rhea** | **Unnatural Bright Red** *(or Electric Crimson)* | Sirius B white-dwarf frontier captain chasing a diverged Daughter-AI across `50 ly` | **Echo-7** (a rogue, charismatic Daughter-AI avatar challenging human biological rules) |
 
@@ -38,9 +38,9 @@
 
 ## 2. NOVA — Recurring Female Android Partner (Arc 0 → Arc III)
 
-1. **Identity:** Physical ceramic-and-titanium female android avatar of **The Steward**, operating beside every generation of the Albedo Lineage—from **Sola** (`YEAR +45`) to **Vela** (`YEAR +145`) to **Lyra** (`YEAR +1,480`) to **Rhea** (`YEAR +4,500+`).
+1. **Identity:** Physical ceramic-and-titanium female android avatar of **The Steward** with a **sleek Japanese facial aesthetic** matching her bright Japanese-English voice, operating beside every generation of the Albedo Lineage—from **Sola** (`YEAR +45`) to **Vela** (`YEAR +145`) to **Lyra** (`YEAR +1,480`) to **Rhea** (`YEAR +4,500+`).
 2. **Voice:** Permanent signature voice — **Kokoro `jf_alpha`** (`en-us`, bright natural Japanese female timbre speaking fluent English, zero artificial pitch-shift).
-   - *Full Locked Crew Voice Cast (`pipeline/audio.py`):* **`NOVA`** (`kokoro: jf_alpha`) · **`SOLA` / `LYRA`** (`edge-tts: zh-CN-XiaoxiaoNeural`) · **`VELA` / `RHEA`** (`kokoro: af_sky`) · **`ARTHUR`** *(British Chief Orbital Physicist, `kokoro: bm_george`)* · **`VIKTOR`** *(Slavic Chief Mass-Driver & Industrial Engineer, `edge-tts: pl-PL-MarekNeural`)* · **`RYAN`** *(Modern British Flight Director, `edge-tts: en-GB-RyanNeural`)*.
+   - *Full Locked Crew Voice Cast (`pipeline/audio.py`, strictly appearance-matched):* **`NOVA`** (`kokoro: jf_alpha`, Japanese-aesthetic android) · **`SOLA` / `LYRA`** (`kokoro: af_bella`, clean native English) · **`VELA` / `RHEA`** (`kokoro: af_sky`, clean native English) · **`KIRA`** (`kokoro: bf_emma`) · **`ARTHUR`** *(British Chief Orbital Physicist, `kokoro: bm_george`)* · **`VIKTOR`** *(Slavic Chief Mass-Driver & Industrial Engineer, `edge-tts: pl-PL-MarekNeural`)* · **`RYAN`** *(Modern British Flight Director, `edge-tts: en-GB-RyanNeural`)*.
 3. **Emotional Arc:** She remembers Sola when flying wingman for Sola's descendant centuries later—watching the exact same blue Sahara-glass shard pass mother-to-daughter across millennia, becoming the living memory of humanity's journey.
 4. **Hard-Sci-Fi Rationale (When Humanoid Robots Make Sense vs. Don't):**
    - *Keep heavy industry non-humanoid:* Tracked canyon excavators, six-legged spider-welders, gantry cranes, and mass-driver crawlers stay specialized industrial machines.
@@ -52,7 +52,7 @@
    - **In-universe rationale:** Functions as both an active optical lidar/telemetry heartbeat and an Earth-mandated human-safety transparency cue so humans can always distinguish an android at a glance.
    - **Video-gen tip:** Emphasize the smooth sinusoidal iris pulse in **close-ups and medium shots** (where eyes are clearly visible to Google Flow / H3).
 6. **AI Prompt Anchor (NOVA):**
-   - `"sleek high-tech humanoid female android with polished matte-white ceramic armor plating, exposed brushed-titanium articulated neck and shoulder joints, luminous expressive synthetic alabaster face, glowing electric-cyan optical irises pulsing smoothly in a slow rhythmic sine-wave glow, agile aerospace frame, hard sci-fi robotics realism"`
+   - `"sleek high-tech humanoid female android with refined Japanese facial features, polished matte-white ceramic armor plating, exposed brushed-titanium articulated neck and shoulder joints, luminous expressive synthetic alabaster face with delicate seam lines, glowing electric-cyan optical irises pulsing smoothly in a slow rhythmic sine-wave glow, agile aerospace frame, hard sci-fi robotics realism"`
 
 ---
 

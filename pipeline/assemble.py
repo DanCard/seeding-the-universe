@@ -78,6 +78,8 @@ class Shot:
     hud_color: str = "0x5CE1E6"
     ken_burns: str = "zoom_in"
     label: str = ""
+    native_audio: bool = False  # True = 1.0x real-time clip playback preserving native lip-synced dialogue & SFX
+    clip_sfx_vol: float = 0.0   # >0 mixes clip's own native SFX track (0:a:0) underneath VO at this volume
 
 
 def pick_font(bold: bool = False) -> str:
@@ -321,6 +323,44 @@ def _build_visual_segment(
 
     if clip_path is not None:
         src_dur = probe_duration(clip_path) or dur
+        if shot.native_audio:
+            # Action-film mode: strictly 1.0x real-time (zero slow-mo stretch), preserving native dialogue & SFX!
+            dur = src_dur
+            vf_parts = [
+                f"scale={WIDTH}:{HEIGHT}:force_original_aspect_ratio=increase",
+                f"crop={WIDTH}:{HEIGHT}",
+                f"fps={FPS}",
+                *overlays,
+            ]
+            # Re-evaluate fade_out / watermark durations cleanly for exact 1.0x src_dur
+            overlays_1x = [
+                *build_banner_filters(shot, dur, tmp_dir, out_path.stem),
+                *build_hud_filters(shot, dur, tmp_dir, out_path.stem),
+                build_watermark_filter(tmp_dir, out_path.stem, dur, idx),
+            ]
+            if shot.fade_in > 0:
+                overlays_1x.append(f"fade=t=in:st=0:d={shot.fade_in:.3f}")
+            if shot.fade_out > 0:
+                overlays_1x.append(f"fade=t=out:st={max(0.0, dur - shot.fade_out):.3f}:d={shot.fade_out:.3f}")
+            vf_parts = [
+                f"scale={WIDTH}:{HEIGHT}:force_original_aspect_ratio=increase",
+                f"crop={WIDTH}:{HEIGHT}",
+                f"fps={FPS}",
+                *overlays_1x,
+            ]
+            af_1x = f"loudnorm=I=-16:TP=-1.5:LRA=11,aresample={AUDIO_RATE},aformat=channel_layouts=stereo"
+            cmd = [
+                "ffmpeg", "-y", "-i", str(clip_path),
+                "-vf", ",".join(vf_parts),
+                "-af", af_1x,
+                "-map", "0:v:0", "-map", "0:a:0",
+                "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18",
+                "-c:a", "aac", "-ar", str(AUDIO_RATE), "-ac", "2", "-b:a", "192k", "-t", f"{dur:.3f}",
+                str(out_path),
+            ]
+            run_ffmpeg(cmd)
+            return dur, f"VIDEO 1x+SFX ({clip_path.name})"
+
         pts_scale = max(1.0, dur / max(src_dur, 0.5))
         vf_parts = [
             f"scale={WIDTH}:{HEIGHT}:force_original_aspect_ratio=increase",
@@ -330,7 +370,15 @@ def _build_visual_segment(
             *overlays,
         ]
         cmd = ["ffmpeg", "-y", "-i", str(clip_path)]
-        if vo_path is not None:
+        if vo_path is not None and shot.clip_sfx_vol > 0.0:
+            cmd.extend(["-i", str(vo_path)])
+            fc = (
+                f"[0:a]aresample={AUDIO_RATE},aformat=channel_layouts=stereo,atrim=0:{dur:.3f},apad=whole_dur={dur:.3f},volume={shot.clip_sfx_vol:.3f}[sfx];"
+                f"[1:a]aresample={AUDIO_RATE},aformat=channel_layouts=stereo,adelay=250|250,apad=whole_dur={dur:.3f},volume=1.18[vo];"
+                f"[sfx][vo]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[aout]"
+            )
+            cmd.extend(["-vf", ",".join(vf_parts), "-filter_complex", fc, "-map", "0:v:0", "-map", "[aout]"])
+        elif vo_path is not None:
             cmd.extend(["-i", str(vo_path)])
             af = f"aresample={AUDIO_RATE},aformat=channel_layouts=stereo,adelay=300|300,apad=whole_dur={dur:.3f},volume=1.18"
             cmd.extend(["-vf", ",".join(vf_parts), "-af", af, "-map", "0:v:0", "-map", "1:a:0"])
@@ -456,13 +504,14 @@ def assemble_episode(episode_dir: Path, check_only: bool = False) -> Path | None
         ])
 
         score_wav = audio_dir / "score_bed.wav"
-        if score_wav.exists():
+        score_vol = float(getattr(mod, "SCORE_VOLUME", 0.34))
+        if score_wav.exists() and score_vol > 0.0:
             run_ffmpeg([
                 "ffmpeg", "-y",
                 "-i", str(joined_mp4),
                 "-i", str(score_wav),
                 "-filter_complex",
-                f"[1:a]atrim=0:{total_dur:.3f},afade=t=out:st={max(0.0, total_dur-2.5):.3f}:d=2.5,volume=0.34[bg];"
+                f"[1:a]atrim=0:{total_dur:.3f},afade=t=out:st={max(0.0, total_dur-2.5):.3f}:d=2.5,volume={score_vol:.3f}[bg];"
                 f"[0:a][bg]amix=inputs=2:duration=first:dropout_transition=0:normalize=0[aout]",
                 "-map", "0:v:0", "-map", "[aout]",
                 "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
