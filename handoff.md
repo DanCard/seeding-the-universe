@@ -1,6 +1,6 @@
 # Session Handoff: SEEDING THE UNIVERSE
 
-*Last updated: 2026-12-26 ~19:17 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
+*Last updated: 2026-12-27 ~20:35 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
 
 ---
 
@@ -48,6 +48,8 @@
     - Updated `canon/decisions.md`, `stories/character-and-action-bible.md`, and `pipeline/audio.py` per owner approval: blonde (vivid bright golden-yellow hair, ultrawhite skin, bright blue eyes) lead in Ep 1.1 (`vela_ref.png`); sleek Japanese facial aesthetic for `NOVA` (`nova_ref.png`, old Western ref archived in `stories/references/archive/`) matching her Japanese-English voice; `SOLA`/`LYRA` switched to clean native English (`kokoro: af_bella`) so voice strictly matches on-screen appearance.
     - Upgraded `pipeline/assemble.py` with `Shot.native_audio=True` (strict 1.0× real-time playback, zero slow-mo stretch, preserves Flow's 48 kHz lip-synced dialogue & SFX normalized via `loudnorm` + `aresample=48000`), `Shot.clip_sfx_vol` (mixes native clip SFX under short VO on wide spectacle shots), and configurable `SCORE_VOLUME` (`0.10` low-volume background music).
     - Rebuilt Ep 1.1 *"Shattering Vesta"* into a tight **`93.4s` (`13` shots, `10/10` full-motion 1.0× Google Flow)** native lip-sync + SFX cut: generated 4 new high-speed banking/action keyframes (`sv_01_fast.png`, `sv_03_jp.png`, `sv_04b_blow.png`, `sv_05_v2.png`) locally via Qwen-Image-2.1 Turbo and animated 5 native-dialogue **Omni 1.2 Flash** clips (`120 credits` → **`762` credits remaining** on `cardenas.kin@gmail.com`) with airtight orbital-braking physics dialogue + `test_action_dogfight_flow.mp4` + 4 reused Explainer Part 3 clips at 1.0× with native SFX. Assembled `out/ep1-1-shattering-vesta-20261226-191607.mp4` (all superseded clips, VO, and renders archived cleanly in `archive/`).
+14. **Physics Exploration Note Added (`notes/giant-planet-atmospheres-and-fusion-waste.md`, 2026-12-27):**
+    - Documented giant-planet atmospheric megastructures (CNT/graphene cylinders, Shellworlds around Saturn/Uranus/Neptune/Jupiter, heated-$\text{H}_2$ aerostats), retrograde orbital braking vs. Venus $\text{CO}_2$ Bosch carbon surplus on Mars (`~7.0 × 10¹⁹ kg` free C = `~163 m` globally), cryogenic frozen-gas engineering ($\text{CH}_4$, $\text{H}_2\text{O}$/Pykrete, $\text{NH}_3$, $\text{CO}_2$, $\text{N}_2/\text{O}_2$, $\text{H}_2$), polymerizing $\text{CH}_4$ / Venus $\text{CO}_2$ + $\text{H}_2$ into HDPE/UHMWPE for Mars-orbit habitats, skyhooks, and radiation shielding (`389 kg` polyethylene per tonne of Mars ocean water), and fusion waste products (Helium-4 ash, neutron-activated walls, and waste heat).
 
 ---
 
@@ -134,7 +136,7 @@
 
 ## 6. Uncommitted Changes
 
-- None (clean working tree after committing Action Series Ep 1.1 v2 1.0× native lip-sync/SFX rebuild, blonde Vela + Japanese-aesthetic NOVA updates, and canon/pipeline enhancements). Local-only gitignored assets (`clips/`, `score_bed.wav`, `out/*.mp4`, `archive/`) stay in place on disk.
+- None (clean working tree after committing `notes/giant-planet-atmospheres-and-fusion-waste.md` and `handoff.md`). Local-only gitignored assets (`clips/`, `score_bed.wav`, `out/*.mp4`, `archive/`) stay in place on disk.
 
 ## 7. Next Steps (in order)
 
@@ -154,7 +156,7 @@
   - Master plan: `plans/terraforming-the-universe.md`
   - Reddit post (title locked): `plans/reddit-mars-venus-post.md`
   - Stories: `stories/character-and-action-bible.md`, `stories/series-outline.md`
-  - Technical notes: `notes/fusion-timeline-compression.md`
+  - Technical notes: `notes/fusion-timeline-compression.md`, `notes/giant-planet-atmospheres-and-fusion-waste.md`
   - YouTube publishing kit (Parts 0–1 metadata + thumbnails): `videos/01-solar-system/youtube-publishing.md`
 - **Physics scripts:** `physics/` (`earth_greening`, `mercury_rock_mars`, `orbital_sandbag_ring`, `hot_mars`, `ganymede_mass_accel_plan`, `venus_fast`, `interstellar_physics`)
 - **Pipeline commands** (run from the repo root):
