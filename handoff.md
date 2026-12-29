@@ -55,7 +55,7 @@
     - Created `videos/02-interstellar/00-the-space-gate-highway/script.md` and `timeline.py` (8 visual shots + 3 cards, permanent cast `LYRA`/`VIKTOR`/`ARTHUR`/`NOVA`/`RYAN`, teasing the follow-up Space-Gate Crisis action episode). Ready to generate local keyframes, VO, and Ken Burns animatic on owner approval.
 16. **Mercury Two-Stage Orbital Accelerator Canon Upgrade (`2026-12-29`, owner approved):**
     - Audited an `r/terraforming` physics critique of Mercury's `11.3 ZW` Solar Forge (`plans/reddit-reply-mercury-forge.md`). Confirmed the Forge is an orbital partial Dyson swarm (`~0.01%` Dyson sphere, `4.15 × 10¹⁸ m²`, `0.000013%` of Mercury's mass at `10 g/m²`) and that vacuum sunshades/poles/nightside negate `400 °C` solar heating, **while discovering** that dumping `5%` waste heat from `11.3 ZW` directly on Mercury's crust would melt the surface (`7.56 MW/m²` → `3,398 K`).
-    - Added Section 6 to `physics/mercury_rock_mars.py` verifying the **Two-Stage Orbital Accelerator** fix: Stage 1 surface lift to `v_esc = 4.25 km/s` (`0.22%` of Forge power = `24.6 EW`, `5%` waste flux `16.4 kW/m²` / `733 K`), Stage 2 `3,000 → 20,000 km` orbital accelerator & `1,500 K` radiator ring (`16.4×` Mercury area vs. `13.2×` needed) coupling `100%` of the `2.48 × 10¹⁷ N` recoil thrust back to Mercury via gravity/tethers (`4.06 × 10¹⁸ kg` = `0.0012%` of Mercury). Recorded in `canon/decisions.md` and `canon/glossary.md`.
+    - Added Section 6 to `physics/mercury_rock_mars.py` verifying the **Two-Stage Orbital Accelerator** fix: Stage 1 surface lift to `v_esc = 4.25 km/s` (`0.22%` of Forge power = `24.6 EW`, `5%` waste flux `16.4 kW/m²` / `733 K`), Stage 2 `3,000 → 20,000 km` orbital accelerator & `1,500 K` radiator ring (`16.4×` Mercury area vs. `13.2×` needed) coupling `100%` of the `2.48 × 10¹⁷ N` recoil thrust back to Mercury via gravity/tethers (`4.06 × 10¹⁸ kg` = `0.0012%` of Mercury). Recorded in `canon/decisions.md`, `canon/glossary.md`, and `notes/mercury-forge-thermal-physics.md` (including gravity-tether mechanics, firing-cadence $T^4$ tradeoffs, surface-radiator view-factor limits, and core heat-sink binding-energy proof).
 
 ---
 
@@ -162,7 +162,7 @@
   - Master plan: `plans/terraforming-the-universe.md`
   - Reddit post (title locked): `plans/reddit-mars-venus-post.md`
   - Stories: `stories/character-and-action-bible.md`, `stories/series-outline.md`
-  - Technical notes: `notes/fusion-timeline-compression.md`, `notes/giant-planet-atmospheres-and-fusion-waste.md`
+  - Technical notes: `notes/fusion-timeline-compression.md`, `notes/giant-planet-atmospheres-and-fusion-waste.md`, `notes/mercury-forge-thermal-physics.md`
   - YouTube publishing kit (Parts 0–1 metadata + thumbnails): `videos/01-solar-system/youtube-publishing.md`
 - **Physics scripts:** `physics/` (`earth_greening`, `mercury_rock_mars`, `orbital_sandbag_ring`, `hot_mars`, `ganymede_mass_accel_plan`, `venus_fast`, `interstellar_physics`)
 - **Pipeline commands** (run from the repo root):
