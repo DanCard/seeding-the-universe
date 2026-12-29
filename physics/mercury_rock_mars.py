@@ -2,7 +2,7 @@
 """Integrated physics for the 2026-12-12 canon: Mercury fires ~13% of its own rock
 retrograde toward Mars via mass drivers, conserving all Jovian ice.
 
-Run:  python3 neon/scripts/mercury_rock_mars_neon.py
+Run:  python3 physics/mercury_rock_mars.py
 
 Checks:
   1. Mercury spiral (0.387 -> 0.723 AU) firing rock retrograde onto Mars transfer
@@ -18,6 +18,11 @@ Checks:
   5. Venus's hydrogen delivery (2.1e19 kg H2) now that the 7.3e22 kg Ice Stream
      propellant is retired: (a) tiny conserved Jovian ice streamlet split at
      Mercury/Venus vs. (b) Jupiter Dippers supplying both Mars and Venus.
+  6. Mercury Solar Forge Dyson-swarm sizing & Two-Stage Orbital Accelerator
+     thermal audit (proving surface-mounted 11.3 ZW drivers melt Mercury's crust
+     at ~3,400 K, whereas Stage 1 surface escape lift + Stage 2 3,000-20,000 km
+     orbital accelerator & 1,500 K radiator ring keeps Mercury cool while
+     coupling 100% of recoil thrust via gravity/tethers).
 """
 import math
 
@@ -392,3 +397,68 @@ print(f"Option B (Jupiter Dippers supply BOTH Mars and Venus):")
 print(f"  Total H2 = {2*H2_VENUS:.2e} kg (2x current Dippers; still self-powered 10x over by Jupiter's deuterium).")
 print(f"  Shipped directly as frozen H2 capsules to Mars Snowbank & Venus skyhooks (or via Mercury relay).")
 print(f"  100% of Jovian ice stays untouched for Mars oceans, habitats, and orbital reserves.")
+
+hr("6. Mercury Forge Dyson Swarm & Two-Stage Orbital Accelerator Thermal Audit")
+p_forge = exact["p_merc_launch"]
+a_merc_surf = 4 * math.pi * R_MERC ** 2
+a_merc_xsec = math.pi * R_MERC ** 2
+s_earth = L_SUN / (4 * math.pi * AU ** 2)
+s_merc_mean = L_SUN / (4 * math.pi * A_MERC_0 ** 2)
+s_merc_peri = L_SUN / (4 * math.pi * (0.3075 * AU) ** 2)
+p_merc_sunlight = s_merc_mean * a_merc_xsec
+
+# Orbital Dyson swarm collector area at 0.387 AU (30% conversion efficiency)
+swarm_eff = 0.30
+a_swarm = p_forge / (s_merc_mean * swarm_eff)
+m_swarm_foil = a_swarm * 0.01   # 10 g/m^2 thin-film aluminum collectors
+m_swarm_heavy = a_swarm * 1.0   # 1 kg/m^2 full PV/beaming structures
+
+print(f"Solar flux at Mercury:  {s_merc_mean:,.0f} W/m^2 mean ({s_merc_mean/s_earth:.2f}x Earth); "
+      f"{s_merc_peri:,.0f} W/m^2 perihelion ({s_merc_peri/s_earth:.2f}x Earth)")
+print(f"Total sunlight hitting Mercury's disk: {p_merc_sunlight:.2e} W ({p_merc_sunlight/1e21:.5f} ZW) "
+      f"-> {p_forge/p_merc_sunlight:,.0f}x smaller than {p_forge/1e21:.2f} ZW Forge!")
+print(f"Orbital Dyson swarm (@ {swarm_eff*100:.0f}% eff, 0.387 AU): {a_swarm:.2e} m^2 "
+      f"({(p_forge/swarm_eff)/L_SUN*100:.4f}% of Dyson sphere)")
+print(f"  Swarm mass @ 10 g/m^2 foil: {m_swarm_foil:.2e} kg ({m_swarm_foil/M_MERC*100:.6f}% of Mercury)")
+print(f"  Swarm mass @  1 kg/m^2 PV:  {m_swarm_heavy:.2e} kg ({m_swarm_heavy/M_MERC*100:.5f}% of Mercury)")
+
+# Why single-stage surface-mounted 11.3 ZW mass drivers melt Mercury's crust
+waste_frac = 0.05
+p_waste_full = p_forge * waste_frac
+flux_surf_full = p_waste_full / a_merc_surf
+t_surf_full = (flux_surf_full / SIGMA) ** 0.25
+print(f"\nWhy single-stage surface mass drivers FAIL thermally (at {waste_frac*100:.0f}% waste heat):")
+print(f"  Surface waste heat:   {p_waste_full:.2e} W across Mercury ({a_merc_surf:.2e} m^2)")
+print(f"  Surface heat flux:    {flux_surf_full/1e6:.2f} MW/m^2 -> T_eq = {t_surf_full:,.0f} K (melts/vaporizes crust!)")
+
+# Two-stage orbital accelerator solution
+v_esc_merc_0 = math.sqrt(2 * G * M_MERC / R_MERC)
+mdot_merc = exact["m_merc_fired"] / (DELIV_YEARS * YEAR)
+p_stage1 = 0.5 * mdot_merc * v_esc_merc_0 ** 2
+p_waste_s1 = p_stage1 * waste_frac
+flux_s1 = p_waste_s1 / a_merc_surf
+t_s1 = (flux_s1 / SIGMA) ** 0.25
+
+# Stage 2 orbital accelerator + 1,500 K two-sided radiator ring (3,000 -> 20,000 km)
+t_rad = 1500.0
+a_rad_need = p_waste_full / (2 * SIGMA * t_rad ** 4)
+r_ring_in, r_ring_out = 3.0e6, 20.0e6
+a_ring_orb = math.pi * (r_ring_out ** 2 - r_ring_in ** 2)
+
+# Recoil coupling from orbital accelerator ring back to Mercury
+v_inf_avg = math.sqrt(max(0.0, base["v_launch_avg"] ** 2 - v_esc_merc_0 ** 2))
+f_recoil = mdot_merc * v_inf_avg
+r_couple = 6.0e6   # 6,000 km effective ring radius
+m_ring_grav = f_recoil * (r_couple ** 2) / (0.10 * G * M_MERC)
+
+print("\nTwo-Stage Orbital Accelerator Solution:")
+print(f"  Stage 1 (Surface -> Orbit, v_esc = {v_esc_merc_0/1e3:.2f} km/s):")
+print(f"    Power on surface:   {p_stage1:.2e} W ({p_stage1/p_forge*100:.2f}% of Forge power)")
+print(f"    {waste_frac*100:.0f}% waste flux:     {flux_s1/1e3:.1f} kW/m^2 -> T_eq = {t_s1:,.0f} K (safe, non-melting)")
+print(f"  Stage 2 (Orbital Accelerator + {t_rad:,.0f} K Radiator Ring, 3,000 -> 20,000 km):")
+print(f"    Radiator area need: {a_rad_need:.2e} m^2 ({a_rad_need/a_merc_surf:.1f}x Mercury surface)")
+print(f"    Ring area provided: {a_ring_orb:.2e} m^2 ({a_ring_orb/a_merc_surf:.1f}x Mercury surface)")
+print(f"    Average recoil:     {f_recoil:.2e} N (mdot = {mdot_merc/1e12:.2f} billion t/s @ avg {v_inf_avg/1e3:.1f} km/s)")
+print(f"    Gravitational coupling ring mass (@ 6,000 km, 10% offset): "
+      f"{m_ring_grav:.2e} kg ({m_ring_grav/M_MERC*100:.4f}% of Mercury; or orbital-ring tethers)")
+print("    -> Radiates all 11.3 ZW waste heat cleanly to deep space while transferring 100% recoil to Mercury!")

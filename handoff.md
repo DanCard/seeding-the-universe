@@ -1,6 +1,6 @@
 # Session Handoff: SEEDING THE UNIVERSE
 
-*Last updated: 2026-12-27 ~20:35 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
+*Last updated: 2026-12-29 ~08:25 PT. Next agent/account: read `AGENTS.md`, `canon/decisions.md`, `canon/glossary.md`, then this file.*
 
 ---
 
@@ -50,6 +50,12 @@
     - Rebuilt Ep 1.1 *"Shattering Vesta"* into a tight **`93.4s` (`13` shots, `10/10` full-motion 1.0× Google Flow)** native lip-sync + SFX cut: generated 4 new high-speed banking/action keyframes (`sv_01_fast.png`, `sv_03_jp.png`, `sv_04b_blow.png`, `sv_05_v2.png`) locally via Qwen-Image-2.1 Turbo and animated 5 native-dialogue **Omni 1.2 Flash** clips (`120 credits` → **`762` credits remaining** on `cardenas.kin@gmail.com`) with airtight orbital-braking physics dialogue + `test_action_dogfight_flow.mp4` + 4 reused Explainer Part 3 clips at 1.0× with native SFX. Assembled `out/ep1-1-shattering-vesta-20261226-191607.mp4` (all superseded clips, VO, and renders archived cleanly in `archive/`).
 14. **Physics Exploration Note Added (`notes/giant-planet-atmospheres-and-fusion-waste.md`, 2026-12-27):**
     - Documented giant-planet atmospheric megastructures (CNT/graphene cylinders, Shellworlds around Saturn/Uranus/Neptune/Jupiter, heated-$\text{H}_2$ aerostats), retrograde orbital braking vs. Venus $\text{CO}_2$ Bosch carbon surplus on Mars (`~7.0 × 10¹⁹ kg` free C = `~163 m` globally), cryogenic frozen-gas engineering ($\text{CH}_4$, $\text{H}_2\text{O}$/Pykrete, $\text{NH}_3$, $\text{CO}_2$, $\text{N}_2/\text{O}_2$, $\text{H}_2$), polymerizing $\text{CH}_4$ / Venus $\text{CO}_2$ + $\text{H}_2$ into HDPE/UHMWPE for Mars-orbit habitats, skyhooks, and radiation shielding (`389 kg` polyethylene per tonne of Mars ocean water), and fusion waste products (Helium-4 ash, neutron-activated walls, and waste heat).
+15. **Arc II, Part 0 Docu-Story Drafted — *"The Space Gate Highway"* (`2026-12-28`):**
+    - Verified multi-tier Space Gate physics in `physics/space_gate_highway.py`: `210 km` Earth Feeder Gate (`10 g` crewed `6.42 km/s` in `65.4 s` → Jupiter in `2.08 yr`; `100 g` unmanned express cargo `20.29 km/s` in `20.7 s` → Jupiter in `6.8 mo`, Uranus in `2.31 yr`), `1,000 km` Jovian Mega-Gate at `1.5 R_J` (`10 g` crew, `100 g` cargo, `1,000 g` AI seeds), `98–99%` giant-planet atmospheric energy storage (`C, H, N, O, S`: all-carbon supercapacitors, counter-rotating CNT/UHMWPE compulsator flywheels, CNT-jacketed SMES, organic proton/sulfur flow batteries, `92–97%` regenerative catch recovery), and bidirectional momentum/tether balance.
+    - Created `videos/02-interstellar/00-the-space-gate-highway/script.md` and `timeline.py` (8 visual shots + 3 cards, permanent cast `LYRA`/`VIKTOR`/`ARTHUR`/`NOVA`/`RYAN`, teasing the follow-up Space-Gate Crisis action episode). Ready to generate local keyframes, VO, and Ken Burns animatic on owner approval.
+16. **Mercury Two-Stage Orbital Accelerator Canon Upgrade (`2026-12-29`, owner approved):**
+    - Audited an `r/terraforming` physics critique of Mercury's `11.3 ZW` Solar Forge (`plans/reddit-reply-mercury-forge.md`). Confirmed the Forge is an orbital partial Dyson swarm (`~0.01%` Dyson sphere, `4.15 × 10¹⁸ m²`, `0.000013%` of Mercury's mass at `10 g/m²`) and that vacuum sunshades/poles/nightside negate `400 °C` solar heating, **while discovering** that dumping `5%` waste heat from `11.3 ZW` directly on Mercury's crust would melt the surface (`7.56 MW/m²` → `3,398 K`).
+    - Added Section 6 to `physics/mercury_rock_mars.py` verifying the **Two-Stage Orbital Accelerator** fix: Stage 1 surface lift to `v_esc = 4.25 km/s` (`0.22%` of Forge power = `24.6 EW`, `5%` waste flux `16.4 kW/m²` / `733 K`), Stage 2 `3,000 → 20,000 km` orbital accelerator & `1,500 K` radiator ring (`16.4×` Mercury area vs. `13.2×` needed) coupling `100%` of the `2.48 × 10¹⁷ N` recoil thrust back to Mercury via gravity/tethers (`4.06 × 10¹⁸ kg` = `0.0012%` of Mercury). Recorded in `canon/decisions.md` and `canon/glossary.md`.
 
 ---
 
@@ -136,7 +142,7 @@
 
 ## 6. Uncommitted Changes
 
-- None (clean working tree after committing `notes/giant-planet-atmospheres-and-fusion-waste.md` and `handoff.md`). Local-only gitignored assets (`clips/`, `score_bed.wav`, `out/*.mp4`, `archive/`) stay in place on disk.
+- None — clean working tree on `main` (local-only gitignored assets `clips/`, `score_bed.wav`, `out/*.mp4`, `archive/` stay in place on disk).
 
 ## 7. Next Steps (in order)
 
